@@ -276,4 +276,33 @@ document.addEventListener('DOMContentLoaded', () => {
             cografyaNav.insertBefore(btnWrapper, cografyaNav.firstChild);
         }
     }
+
+    // Dynamic Vatandaşlık Çıkmış Sorular Button in Sidebar
+    const currentPath = window.location.pathname.toLowerCase();
+    if (!currentPath.includes('vatandaslik')) {
+        const sidebarSticky = document.querySelector('aside .sticky');
+        if (sidebarSticky) {
+            const isSubDir = window.location.pathname.includes('/unitler/') || 
+                             window.location.pathname.includes('/turkce/') || 
+                             window.location.pathname.includes('/cografya/') ||
+                             window.location.pathname.includes('\\cografya\\') ||
+                             window.location.pathname.includes('\\unitler\\') ||
+                             window.location.pathname.includes('\\turkce\\');
+            const prefix = isSubDir ? '../' : '';
+            
+            const vatCard = document.createElement('div');
+            vatCard.className = 'bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden p-3 space-y-2 mt-4';
+            vatCard.innerHTML = `
+                <div class="text-[10px] font-bold text-slate-400 dark:text-slate-350 uppercase tracking-widest px-1 flex items-center gap-1.5">
+                    <i class="fas fa-scale-balanced text-[10px]"></i>
+                    <span>Vatandaşlık</span>
+                </div>
+                <a href="${prefix}vatandaslik/test-coz.html" class="w-full flex items-center justify-between bg-purple-50 dark:bg-purple-950/40 hover:bg-purple-100/50 dark:hover:bg-purple-900/30 text-purple-600 dark:text-purple-400 px-3 py-2.5 rounded-xl font-semibold transition-all hover:scale-[1.02] border border-purple-100 dark:border-purple-900/20">
+                    <span class="flex items-center text-xs">Çıkmış Sorular</span>
+                    <i class="fas fa-chevron-right text-[9px] opacity-75"></i>
+                </a>
+            `;
+            sidebarSticky.appendChild(vatCard);
+        }
+    }
 });
