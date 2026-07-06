@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
@@ -41,6 +41,7 @@
                     <a href="turkce.html" class="px-3 py-2 rounded-lg font-bold text-sm transition-colors text-slate-500 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 font-semibold">Türkçe</a>
                     <a href="cografya.html" class="px-3 py-2 rounded-lg text-slate-500 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 font-semibold text-sm transition-colors">Coğrafya</a>
                     <a href="vatandaslik.html" class="px-3 py-2 rounded-lg text-slate-500 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 font-semibold text-sm transition-colors">Vatandaşlık</a>
+                    <a href="guncel.html" class="px-3 py-2 rounded-lg text-slate-500 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 font-semibold text-sm transition-colors">Güncel</a>
                 </nav>
                 
                 <!-- Arama Kutusu -->
@@ -70,9 +71,19 @@
                 </a>
 
                 <a href="flashcards.html" class="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-violet-500 to-purple-600 text-white px-4 py-3.5 rounded-2xl font-bold shadow-lg shadow-violet-200 dark:shadow-none hover:shadow-xl hover:-translate-y-1 transition-all duration-300 mb-2 group">
-                    <i class="fas fa-layer-group text-lg group-hover:rotate-6 transition-transform"></i>
-                    <span>Hafıza Kartları</span>
+                    <i class="fas fa-clipboard-question text-lg group-hover:rotate-6 transition-transform"></i>
+                    <span>Soru / Cevap</span>
                 </a>
+
+                <a href="tarih_ozetleri.html" class="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-blue-500 to-indigo-600 text-white px-4 py-3.5 rounded-2xl font-bold shadow-lg shadow-blue-200 dark:shadow-none hover:shadow-xl hover:-translate-y-1 transition-all duration-300 mb-2 group">
+                    <i class="fas fa-book-open text-lg group-hover:rotate-6 transition-transform"></i>
+                    <span>Kart Özet</span>
+                </a>
+
+                <button onclick="startZorSorular(event)" id="zorSorularBtn" class="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-rose-500 to-red-600 text-white px-4 py-3.5 rounded-2xl font-bold shadow-lg shadow-rose-200 dark:shadow-none hover:shadow-xl hover:-translate-y-1 transition-all duration-300 mb-2 group cursor-pointer">
+                    <i class="fas fa-exclamation-triangle text-lg group-hover:rotate-12 transition-transform"></i>
+                    <span>Zor Sorular / Zor Bilgiler</span>
+                </button>
 
                 <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden">
                     <button onclick="toggleSidebarSection('unitNav', this)" class="w-full text-xs font-bold text-slate-400 dark:text-slate-300 uppercase tracking-widest p-4 flex items-center justify-between hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors cursor-pointer">
@@ -237,17 +248,19 @@
             </div>
         </aside>
         <main class="flex-1 space-y-8 lg:space-y-12">
-            <header class="space-y-4 bg-white dark:bg-slate-800 p-8 md:p-12 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-700 relative overflow-hidden">
-                <div class="absolute right-0 bottom-0 opacity-5 dark:opacity-10 pointer-events-none transform translate-x-1/4 translate-y-1/4">
-                    <i class="fas fa-landmark text-[20rem]"></i>
-                </div>
-                <div class="relative z-10">
-                    <h2 class="text-4xl md:text-5xl font-black text-slate-900 dark:text-white leading-tight tracking-tight mb-2">Tarih</h2>
-                    <p class="text-slate-500 dark:text-slate-200 text-base max-w-2xl">İslamiyet öncesinden Çağdaş Türk ve Dünya tarihine kadar kapsamlı özetler.</p>
-                </div>
-            </header>
+            <!-- WRAPPER FOR ORIGINAL MAIN GRID -->
+            <div id="originalMainContent" class="space-y-8 lg:space-y-12">
+                <header class="space-y-4 bg-white dark:bg-slate-800 p-8 md:p-12 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-700 relative overflow-hidden">
+                    <div class="absolute right-0 bottom-0 opacity-5 dark:opacity-10 pointer-events-none transform translate-x-1/4 translate-y-1/4">
+                        <i class="fas fa-landmark text-[20rem]"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <h2 class="text-4xl md:text-5xl font-black text-slate-900 dark:text-white leading-tight tracking-tight mb-2">Tarih</h2>
+                        <p class="text-slate-500 dark:text-slate-200 text-base max-w-2xl">İslamiyet öncesinden Çağdaş Türk ve Dünya tarihine kadar kapsamlı özetler.</p>
+                    </div>
+                </header>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                 <a href="unitler/unite1.html" class="group bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative overflow-hidden flex flex-col h-full">
                     <div class="w-12 h-12 bg-indigo-50 dark:bg-indigo-900/40 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                         <i class="fas fa-landmark text-indigo-500 dark:text-indigo-400 text-xl"></i>
@@ -548,13 +561,79 @@
                         <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform"></i>
                     </div>
                 </a>
+            </div> <!-- End of grid -->
+            </div> <!-- End of originalMainContent -->
 
+            <!-- ZOR / BİLGİ KISMI -->
+            <div id="zorQuestionsSection" class="hidden space-y-8">
+                <!-- Top Header Bar -->
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 bg-white dark:bg-slate-800 p-6 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-700">
+                    <div>
+                        <button onclick="hideZorSection()" class="inline-flex items-center text-sm font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 mb-2 transition-colors cursor-pointer">
+                            <i class="fas fa-arrow-left mr-2"></i> Tüm Üniteler
+                        </button>
+                        <h2 id="zorTitle" class="text-3xl font-black text-slate-900 dark:text-white leading-tight">Zor Sorular / Zor Bilgiler</h2>
+                    </div>
+                    <!-- Tabs -->
+                    <div class="flex bg-slate-100 dark:bg-slate-700/60 p-1.5 rounded-2xl self-start sm:self-center">
+                        <button onclick="switchZorTab('questions')" id="tabBtn-questions" class="px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer">
+                            Zor Soru Çöz <span id="zorQuestionsBadge" class="ml-1 px-1.5 py-0.5 text-[10px] bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300 rounded-md">0</span>
+                        </button>
+                        <button onclick="switchZorTab('cards')" id="tabBtn-cards" class="px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer">
+                            Zor Bilgiler <span id="zorCardsBadge" class="ml-1 px-1.5 py-0.5 text-[10px] bg-amber-100 text-amber-700 dark:bg-amber-900/50 dark:text-amber-300 rounded-md">0</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Questions Container -->
+                <div id="zorTab-questions" class="space-y-6">
+                    <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 md:p-8 border border-slate-100 dark:border-slate-700 shadow-sm space-y-6 max-w-3xl mx-auto">
+                        <div class="flex items-center justify-between gap-4">
+                            <span id="zorQuestionMeta" class="px-3.5 py-1.5 bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400 rounded-xl text-xs font-extrabold uppercase tracking-wider">Deneme ? - Soru ?</span>
+                            <span class="text-xs text-slate-400 dark:text-slate-500 font-bold">Zor Soru Havuzu</span>
+                        </div>
+                        <p id="zorQuestionText" class="text-slate-800 dark:text-slate-100 font-bold text-[16px] md:text-[18px] leading-relaxed">Soru yükleniyor...</p>
+                        <div id="zorQuestionOptions" class="space-y-3">
+                            <!-- Options populate here -->
+                        </div>
+                        <!-- Solution block -->
+                        <div id="zorQuestionExplanation" class="hidden bg-indigo-50/50 dark:bg-indigo-950/20 rounded-3xl p-6 border border-indigo-100/40 dark:border-indigo-900/40 space-y-3 transition-all duration-300">
+                            <div class="flex items-center text-indigo-600 dark:text-indigo-400 font-extrabold text-sm">
+                                <i class="fas fa-info-circle mr-2"></i> ÇÖZÜM VE ANALİZ
+                            </div>
+                            <p id="zorQuestionExplanationText" class="text-slate-600 dark:text-slate-300 text-[14px] leading-relaxed font-medium"></p>
+                        </div>
+                        <!-- Next question button -->
+                        <div class="flex justify-end pt-2">
+                            <button id="zorNextBtn" onclick="loadNextRandomZorQuestion()" class="flex items-center gap-2 bg-rose-600 hover:bg-rose-700 active:scale-95 text-white px-6 py-3 rounded-2xl font-bold transition-all shadow-md shadow-rose-200 dark:shadow-none cursor-pointer">
+                                <span>Sonraki Soru</span> <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cards Container -->
+                <div id="zorTab-cards" class="hidden space-y-6">
+                    <!-- Search Box -->
+                    <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm max-w-md mx-auto relative flex items-center">
+                        <i class="fas fa-search text-slate-400 dark:text-slate-500 ml-2"></i>
+                        <input type="text" id="zorCardSearch" oninput="filterZorCards()" placeholder="Zor bilgilerde ara (örn: Gedik, İstimâlet...)" class="w-full bg-transparent border-none outline-none ml-3 text-sm text-slate-800 dark:text-slate-200 placeholder-slate-400">
+                    </div>
+                    <!-- Cards Grid -->
+                    <div id="zorCardsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- JS will populate info cards here -->
+                    </div>
+                </div>
             </div>
         </main>
     </div>
 
+    <!-- DB Import scripts -->
+    <script src="assets/js/tarihZorQuestions.js"></script>
+    <script src="assets/js/tarihZorKartlari.js"></script>
+
     <script>
-        if (localStorage.getItem('darkMode') === 'true') document.documentElement.classList.add('dark');
+        if (localStorage.getItem('darkMode') === 'true' || localStorage.getItem('dark-mode') === 'true') document.documentElement.classList.add('dark');
         
         function toggleSidebarSection(id, btn) {
             const nav = document.getElementById(id);
@@ -562,7 +641,205 @@
             nav.classList.toggle('hidden');
             chevron.classList.toggle('rotate-180');
         }
+
+        let currentZorQuestion = null;
+
+        function startZorSorular(e) {
+            if (e) e.preventDefault();
+            alert("Çok Yakında...");
+        }
+
+        function hideZorSection() {
+            document.getElementById('zorQuestionsSection').classList.add('hidden');
+            document.getElementById('originalMainContent').classList.remove('hidden');
+        }
+
+        function switchZorTab(tab) {
+            const btnQ = document.getElementById('tabBtn-questions');
+            const btnC = document.getElementById('tabBtn-cards');
+            const tabQ = document.getElementById('zorTab-questions');
+            const tabC = document.getElementById('zorTab-cards');
+
+            if (tab === 'questions') {
+                btnQ.className = 'px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer bg-white dark:bg-slate-800 text-slate-800 dark:text-white shadow-sm';
+                btnC.className = 'px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white';
+                tabQ.classList.remove('hidden');
+                tabC.classList.add('hidden');
+            } else {
+                btnC.className = 'px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer bg-white dark:bg-slate-800 text-slate-800 dark:text-white shadow-sm';
+                btnQ.className = 'px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white';
+                tabC.classList.remove('hidden');
+                tabQ.classList.add('hidden');
+            }
+        }
+
+        function loadNextRandomZorQuestion() {
+            const qs = typeof tarihZorQuestions !== 'undefined' ? tarihZorQuestions : [];
+            if (qs.length === 0) return;
+
+            // Select a random question index
+            let randIdx;
+            // Prevent getting the exact same question consecutively if there's more than one
+            do {
+                randIdx = Math.floor(Math.random() * qs.length);
+            } while (qs.length > 1 && currentZorQuestion && currentZorQuestion.index === randIdx);
+
+            const q = qs[randIdx];
+            currentZorQuestion = { ...q, index: randIdx };
+
+            // Update meta header
+            document.getElementById('zorQuestionMeta').textContent = `Deneme ${q.deneme} - Soru ${q.q_num}`;
+
+            // Update question text
+            // Clean option letters if they got appended at the end of the text
+            let cleanText = q.question;
+            const optIndex = cleanText.lastIndexOf(' A)');
+            if (optIndex !== -1 && optIndex > cleanText.length - 80) {
+                cleanText = cleanText.substring(0, optIndex);
+            }
+            document.getElementById('zorQuestionText').textContent = cleanText;
+
+            // Update options
+            const optionsContainer = document.getElementById('zorQuestionOptions');
+            optionsContainer.innerHTML = '';
+
+            // If we don't have option texts parsed nicely, generate default options A to E from question
+            let parsedOpts = q.options;
+            const isPlaceholder = !parsedOpts || Object.values(parsedOpts).every(v => v.length <= 1);
+
+            // Let's attempt to extract option texts if it's placeholder and has A) B) in question
+            if (isPlaceholder) {
+                const match = q.question.match(/A\)\s*(.*?)\s*B\)\s*(.*?)\s*C\)\s*(.*?)\s*D\)\s*(.*?)\s*E\)\s*(.*)$/);
+                if (match) {
+                    parsedOpts = {
+                        A: match[1].trim(),
+                        B: match[2].trim(),
+                        C: match[3].trim(),
+                        D: match[4].trim(),
+                        E: match[5].trim()
+                    };
+                }
+            }
+
+            // Fallback default options
+            if (!parsedOpts || Object.keys(parsedOpts).length === 0) {
+                parsedOpts = { A: "A", B: "B", C: "C", D: "D", E: "E" };
+            }
+
+            Object.entries(parsedOpts).forEach(([letter, text]) => {
+                const displayOpts = (text === letter) ? `${letter} Seçeneği` : text;
+                const btn = document.createElement('button');
+                btn.onclick = () => handleZorOptionClick(btn, letter, q.answer);
+                btn.className = 'w-full text-left px-5 py-4 rounded-2xl border border-slate-100 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700/40 hover:border-slate-300 dark:hover:border-slate-600 transition-all font-medium text-sm text-slate-700 dark:text-slate-200 flex items-center justify-between cursor-pointer group';
+                btn.innerHTML = `
+                    <span class="flex items-center">
+                        <span class="w-8 h-8 rounded-xl bg-slate-100 dark:bg-slate-700 flex items-center justify-center font-bold text-xs mr-3 text-slate-500 dark:text-slate-300 group-hover:bg-indigo-100 dark:group-hover:bg-indigo-900 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">${letter}</span>
+                        <span>${displayOpts}</span>
+                    </span>
+                    <i class="fas status-icon opacity-0 w-4 text-center"></i>
+                `;
+                optionsContainer.appendChild(btn);
+            });
+
+            // Hide explanation block
+            document.getElementById('zorQuestionExplanation').classList.add('hidden');
+            document.getElementById('zorQuestionExplanationText').textContent = '';
+
+            // Hide Next Question button
+            document.getElementById('zorNextBtn').classList.add('opacity-0', 'pointer-events-none');
+        }
+
+        function handleZorOptionClick(selectedBtn, clickedLetter, correctLetter) {
+            const container = document.getElementById('zorQuestionOptions');
+            // Disable all option buttons
+            container.querySelectorAll('button').forEach(btn => {
+                btn.disabled = true;
+                btn.classList.remove('hover:bg-slate-50', 'dark:hover:bg-slate-700/40', 'hover:border-slate-300');
+            });
+
+            const icon = selectedBtn.querySelector('.status-icon');
+            
+            if (clickedLetter === correctLetter) {
+                // Correct choice
+                selectedBtn.classList.add('bg-emerald-50', 'dark:bg-emerald-950/20', 'border-emerald-500', 'text-emerald-700', 'dark:text-emerald-400');
+                selectedBtn.classList.remove('border-slate-100', 'dark:border-slate-700');
+                icon.classList.add('fa-check-circle', 'text-emerald-500');
+                icon.classList.remove('opacity-0');
+            } else {
+                // Incorrect choice
+                selectedBtn.classList.add('bg-rose-50', 'dark:bg-rose-950/20', 'border-rose-500', 'text-rose-700', 'dark:text-rose-400');
+                selectedBtn.classList.remove('border-slate-100', 'dark:border-slate-700');
+                icon.classList.add('fa-times-circle', 'text-rose-500');
+                icon.classList.remove('opacity-0');
+
+                // Find and highlight correct choice
+                container.querySelectorAll('button').forEach(btn => {
+                    const optionLetterSpan = btn.querySelector('span > span');
+                    if (optionLetterSpan && optionLetterSpan.textContent.trim() === correctLetter) {
+                        btn.classList.add('bg-emerald-50', 'dark:bg-emerald-950/20', 'border-emerald-500', 'text-emerald-700', 'dark:text-emerald-400');
+                        btn.classList.remove('border-slate-100', 'dark:border-slate-700');
+                    }
+                });
+            }
+
+            // Reveal solution block
+            const explanationBlock = document.getElementById('zorQuestionExplanation');
+            document.getElementById('zorQuestionExplanationText').textContent = currentZorQuestion.explanation;
+            explanationBlock.classList.remove('hidden');
+            explanationBlock.classList.add('animate-slide-down');
+
+            // Reveal Next Question button
+            document.getElementById('zorNextBtn').classList.remove('opacity-0', 'pointer-events-none');
+        }
+
+        function renderZorCards(cards) {
+            const container = document.getElementById('zorCardsGrid');
+            container.innerHTML = '';
+
+            if (cards.length === 0) {
+                container.innerHTML = `
+                    <div class="col-span-full bg-white dark:bg-slate-800 p-8 rounded-3xl text-center border border-slate-100 dark:border-slate-700 shadow-sm">
+                        <i class="fas fa-check-circle text-emerald-500 text-4xl mb-3"></i>
+                        <p class="text-slate-500 dark:text-slate-300 font-medium">Bilgi kartı bulunamadı.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            cards.forEach(c => {
+                const card = document.createElement('div');
+                card.className = 'bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-md transition-all duration-300 relative overflow-hidden flex flex-col h-full space-y-4';
+                card.innerHTML = `
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 rounded-xl text-xs font-bold flex items-center">
+                            <i class="fas fa-lightbulb mr-1.5"></i> Bilgi Kartı (Deneme ${c.deneme})
+                        </span>
+                    </div>
+                    <h4 class="font-extrabold text-slate-900 dark:text-white text-base leading-snug">${c.title}</h4>
+                    <p class="text-slate-600 dark:text-slate-200 text-[13.5px] leading-relaxed font-medium flex-grow">${c.content}</p>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function filterZorCards() {
+            const query = document.getElementById('zorCardSearch').value.toLowerCase().trim();
+            const cards = typeof tarihZorKartlari !== 'undefined' ? tarihZorKartlari : [];
+            
+            if (!query) {
+                renderZorCards(cards);
+                return;
+            }
+
+            const filtered = cards.filter(c => 
+                c.title.toLowerCase().includes(query) || 
+                c.content.toLowerCase().includes(query)
+            );
+            renderZorCards(filtered);
+        }
     </script>
     <script src="assets/js/script.js"></script>
 </body>
 </html>
+
+

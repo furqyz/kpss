@@ -7,7 +7,7 @@
     <script>
         // Dark mode init – runs before paint to avoid flash
         (function(){
-            const d = localStorage.getItem('dark-mode');
+            const d = localStorage.getItem('dark-mode') || localStorage.getItem('darkMode');
             if(d==='true'||(d===null&&window.matchMedia('(prefers-color-scheme: dark)').matches)) {
                 document.documentElement.classList.add('dark');
             }
@@ -213,9 +213,11 @@
         if (toggleBtn) {
             toggleBtn.addEventListener('click', () => {
                 const isDark = document.documentElement.classList.toggle('dark');
-                localStorage.setItem('dark-mode', isDark ? 'true' : 'false');
+                localStorage.setItem('dark-mode', isDark ? 'true' : 'false'); localStorage.setItem('darkMode', isDark ? 'true' : 'false');
             });
         }
     </script>
 </body>
 </html>
+
+

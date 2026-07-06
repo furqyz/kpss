@@ -1,21 +1,12 @@
 import fitz
-import os
 
-pdf_path = r"c:\Users\67ded\OneDrive\Masaüstü\Özethane\tüik.pdf"
-doc = fitz.open(pdf_path)
-print(f"Number of pages: {len(doc)}")
+doc = fitz.open("pdf/son 15 vat.pdf")
+print("Total pages:", len(doc))
 
+chars_per_page = []
 for i in range(len(doc)):
-    page = doc[i]
-    text = page.get_text()
-    print(f"\n--- Page {i+1} ---")
-    lines = text.split('\n')
-    # Print first few non-empty lines
-    printed = 0
-    for line in lines:
-        cleaned = line.strip()
-        if cleaned:
-            print(f"  {cleaned}")
-            printed += 1
-            if printed >= 10:
-                break
+    text = doc[i].get_text()
+    if len(text) > 0:
+        chars_per_page.append((i+1, len(text)))
+
+print("Pages with text:", chars_per_page)

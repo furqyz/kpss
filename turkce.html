@@ -42,6 +42,7 @@
                     <a href="turkce.html" class="px-3 py-2 rounded-lg font-bold text-sm transition-colors bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400">Türkçe</a>
                     <a href="cografya.html" class="px-3 py-2 rounded-lg text-slate-500 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 font-semibold text-sm transition-colors">Coğrafya</a>
                     <a href="vatandaslik.html" class="px-3 py-2 rounded-lg text-slate-500 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 font-semibold text-sm transition-colors">Vatandaşlık</a>
+                    <a href="guncel.html" class="px-3 py-2 rounded-lg text-slate-500 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 font-semibold text-sm transition-colors">Güncel</a>
                 </nav>
                 
                 <!-- Arama Kutusu -->
@@ -339,10 +340,12 @@
     <script>
         // Dark mode
         const toggle = document.getElementById('dark-mode-toggle');
-        if (localStorage.getItem('darkMode') === 'true') document.documentElement.classList.add('dark');
+        if (localStorage.getItem('darkMode') === 'true' || localStorage.getItem('dark-mode') === 'true') document.documentElement.classList.add('dark');
         toggle.addEventListener('click', () => {
             document.documentElement.classList.toggle('dark');
-            localStorage.setItem('darkMode', document.documentElement.classList.contains('dark'));
+            const isDark = document.documentElement.classList.contains('dark');
+            localStorage.setItem('darkMode', isDark ? 'true' : 'false');
+            localStorage.setItem('dark-mode', isDark ? 'true' : 'false');
         });
 
         function toggleSidebarSection(id, btn) {
@@ -363,3 +366,5 @@
     <script src="assets/js/script.js"></script>
 </body>
 </html>
+
+

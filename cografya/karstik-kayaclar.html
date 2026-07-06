@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
@@ -329,7 +329,7 @@
 
     <!-- Scriptler -->
     <script>
-        if (localStorage.getItem('dark-mode') === 'true') document.documentElement.classList.add('dark');
+        if (localStorage.getItem('darkMode') === 'true' || localStorage.getItem('dark-mode') === 'true') document.documentElement.classList.add('dark');
         
 
         function toggleSidebarSection(id, btn) {
@@ -375,3 +375,5 @@
     <script src="../assets/js/script.js"></script>
 </body>
 </html>
+
+

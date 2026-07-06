@@ -314,6 +314,12 @@
         .card-vatandaslik { background: linear-gradient(135deg, #16a34a 0%, #22c55e 100%); box-shadow: 0 20px 50px rgba(22,163,74,0.4); }
         .card-vatandaslik:hover { box-shadow: 0 30px 70px rgba(22,163,74,0.55); }
 
+        .card-guncel { background: linear-gradient(135deg, #f97316 0%, #d97706 100%); box-shadow: 0 20px 50px rgba(249,115,22,0.4); }
+        .card-guncel:hover { box-shadow: 0 30px 70px rgba(249,115,22,0.55); }
+        @media (min-width: 601px) {
+            .card-guncel { grid-column: span 2; }
+        }
+
         /* Card decorative shapes */
         .card-blob {
             position: absolute;
@@ -529,11 +535,13 @@
         html.dark .subject-card.card-turkce     { box-shadow: 0 20px 50px rgba(225,29,72,0.5); }
         html.dark .subject-card.card-cografya   { box-shadow: 0 20px 50px rgba(8,145,178,0.5); }
         html.dark .subject-card.card-vatandaslik{ box-shadow: 0 20px 50px rgba(22,163,74,0.5); }
+        html.dark .subject-card.card-guncel     { box-shadow: 0 20px 50px rgba(249,115,22,0.5); }
 
         html.dark .subject-card.card-tarih:hover      { box-shadow: 0 32px 70px rgba(79,70,229,0.65); }
         html.dark .subject-card.card-turkce:hover     { box-shadow: 0 32px 70px rgba(225,29,72,0.65); }
         html.dark .subject-card.card-cografya:hover   { box-shadow: 0 32px 70px rgba(8,145,178,0.65); }
         html.dark .subject-card.card-vatandaslik:hover{ box-shadow: 0 32px 70px rgba(22,163,74,0.65); }
+        html.dark .subject-card.card-guncel:hover     { box-shadow: 0 32px 70px rgba(249,115,22,0.65); }
 
         /* Countdown block glow in dark */
         html.dark .countdown-wrap .cd-num {
@@ -543,24 +551,44 @@
         /* ── Mobile Polish ── */
         @media (max-width: 640px) {
             .hero { margin-bottom: 40px; }
-            .hero-title { font-size: 38px; }
-            .hero-sub { font-size: 15px; }
-            
-            .cd-num {
-                min-width: 60px;
-                height: 60px;
-                font-size: 24px;
-                border-radius: 12px;
+            .hero-title { font-size: clamp(32px, 9vw, 48px) !important; letter-spacing: -1px; }
+            .hero-sub { font-size: 14px; max-width: 100%; }
+            .hero-badge { font-size: 10px; padding: 6px 14px; }
+
+            .main { padding: 80px 16px 60px; }
+
+            .subjects-grid {
+                grid-template-columns: 1fr !important;
+                gap: 14px;
             }
-            .cd-sep { font-size: 24px; margin-top: 8px; }
-            .cd-unit { font-size: 9px; }
-            
-            .subject-card { padding: 24px 20px; }
+            /* Güncel (5th card) span reset on mobile */
+            .card-guncel { grid-column: span 1 !important; }
+
+            .subject-card { padding: 22px 18px; border-radius: 22px; }
             .card-title { font-size: 22px; }
+            .card-desc { font-size: 12.5px; }
             .card-icon-wrap { width: 50px; height: 50px; font-size: 22px; }
 
-            .top-bar { padding: 12px 20px; }
-            .logo-text { font-size: 18px; }
+            .cd-num {
+                min-width: 58px;
+                height: 58px;
+                font-size: 22px;
+                border-radius: 12px;
+            }
+            .cd-sep { font-size: 22px; margin-top: 8px; }
+            .cd-unit { font-size: 9px; }
+            .countdown-blocks { gap: 10px; }
+
+            .top-bar { padding: 10px 16px; }
+            .logo-text { font-size: 16px; }
+            .logo-icon { width: 34px; height: 34px; font-size: 13px; border-radius: 10px; }
+        }
+
+        @media (max-width: 380px) {
+            .logo-text { display: none; }
+            .top-bar { padding: 10px 12px; }
+            .cd-num { min-width: 48px; height: 48px; font-size: 18px; }
+            .cd-sep { font-size: 18px; margin-top: 6px; }
         }
 
         /* Tilt effect applied via JS */
@@ -673,6 +701,21 @@
                 </div>
             </a>
 
+            <!-- Güncel Bilgiler -->
+            <a href="guncel.html" class="subject-card card-guncel" onclick="addRipple(event)">
+                <div class="card-blob blob-1"></div>
+                <div class="card-blob blob-2"></div>
+                <div class="card-icon-wrap">🔥</div>
+                <div>
+                    <div class="card-label">Özel Araç</div>
+                    <div class="card-title">Güncel Bilgiler</div>
+                    <div class="card-desc">KPSS Genel Kültür ve Güncel Olaylar için özel flaş kart (bilgi-cevap) çalışma aracı.</div>
+                </div>
+                <div class="card-cta">
+                    Çalışmaya Başla <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
         </div>
 
         <!-- Countdown -->
@@ -719,14 +762,16 @@
             darkIcon.style.color = isDark ? '#fbbf24' : '';
         }
 
-        const saved = localStorage.getItem('darkMode');
+        const saved = localStorage.getItem('darkMode') || localStorage.getItem('dark-mode');
         const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
         applyDark(saved === 'true' || (saved === null && prefersDark));
 
         darkToggle.addEventListener('click', () => {
             const isDark = !document.documentElement.classList.contains('dark');
             applyDark(isDark);
-            localStorage.setItem('darkMode', isDark);
+            const val = isDark ? 'true' : 'false';
+            localStorage.setItem('darkMode', val);
+            localStorage.setItem('dark-mode', val);
         });
 
         // Ripple effect
@@ -827,3 +872,5 @@
     </script>
 </body>
 </html>
+
+

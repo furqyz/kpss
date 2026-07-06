@@ -4,6 +4,15 @@ body {
     font-family: 'Inter', sans-serif; 
     transition: background-color 0.3s ease, color 0.3s ease;
     min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Prevent subpixel blurry text on hardware-accelerated transforms */
+.note-card, .flashcard, button, a, img, svg {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transform: translate3d(0,0,0);
 }
 
 /* Sidebar sticky fix */
@@ -219,16 +228,27 @@ body.revision-mode .exam-memory {
 /* ═══════════════════════════════════════════
    MOBILE RESPONSIVENESS (Touch & Small Screens)
 ═══════════════════════════════════════════ */
+
+/* ---- Tablet: 768px – 1024px ---- */
 @media (max-width: 1024px) {
-    /* Sidebar'ı mobilde daha derli toplu yap */
+    /* Sidebar'ı mobilde horizontal scroll olmadan göster */
     aside {
-        margin-bottom: 20px;
+        margin-bottom: 24px;
+        width: 100% !important;
     }
     aside .sticky {
         max-height: none;
+        overflow-y: visible;
+        position: static !important;
     }
-    
-    /* Not kartlarını tam genişlik yap */
+
+    /* Sidebar butonları tam genişlik */
+    aside a, aside button {
+        padding-top: 0.875rem !important;
+        padding-bottom: 0.875rem !important;
+    }
+
+    /* Not kartlarını tablet/mobil için uygun hale getir */
     .note-card {
         padding: 1.25rem !important;
         margin-bottom: 1.5rem;
@@ -239,33 +259,189 @@ body.revision-mode .exam-memory {
         font-size: 1.75rem !important;
     }
 
-    /* Odaklanma butonlarını mobilde sağ alta çek (Daha rahat tıklanır) */
+    /* Odaklanma butonlarını mobilde sağ alta çek */
     .focus-controls {
         top: auto !important;
-        bottom: 30px !important;
+        bottom: 90px !important;
         right: 20px !important;
         flex-direction: row !important;
     }
-    
+
     .focus-btn {
         width: 54px !important;
         height: 54px !important;
-        border-radius: 50% !important; /* Mobilde yuvarlak butonlar daha iyi durur */
+        border-radius: 50% !important;
+    }
+
+    /* Test (flashcard/question) UI mobil */
+    #question-container, #flashcard-container {
+        padding: 1.25rem !important;
+    }
+
+    /* Arama sonuç kutusu mobil */
+    #searchResults {
+        position: fixed !important;
+        left: 0.5rem !important;
+        right: 0.5rem !important;
+        top: 4rem !important;
+        width: auto !important;
+        max-height: 60vh !important;
+        overflow-y: auto !important;
+        z-index: 9999 !important;
     }
 }
 
+/* ---- Mobile: max 640px ---- */
 @media (max-width: 640px) {
-    /* Header paddinglerini azalt */
+    /* Header paddingleri azalt */
     header .max-w-\[1600px\] {
-        padding-left: 1rem !important;
-        padding-right: 1rem !important;
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
     }
-    
-    /* Logoyu mobilde sadeleştir */
-    .logo-text span {
-        display: none;
+
+    /* Header içeriğini kompakt yap */
+    header {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+    }
+
+    /* Genel layout padding'i azalt */
+    .max-w-\[1600px\].mx-auto {
+        padding: 0.75rem !important;
+    }
+
+    /* Logo metni biraz küçük */
+    .logo-text, .text-xl.font-bold {
+        font-size: 1rem !important;
+    }
+
+    /* Sidebar nav menüleri mobilde yatay scroll ile listele */
+    nav.space-y-1\.5 {
+        max-height: 200px !important;
+    }
+
+    /* Not kartları tam ekran + sıfır yatay taşma */
+    .note-card {
+        padding: 1rem !important;
+        border-radius: 1rem !important;
+        margin-bottom: 1rem !important;
+    }
+
+    /* Tablo overflow düzelt */
+    table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* Test arayüzü */
+    .option-btn, button.option-btn {
+        padding: 0.75rem 1rem !important;
+        font-size: 0.9rem !important;
+    }
+
+    /* İkon + başlık hizalama bozulmasını düzelt */
+    main > header > div {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    /* Geri dön butonu küçük ekranlar için */
+    a.back-btn, a[href*="tarih"], a[href*="index"] {
+        font-size: 0.8rem !important;
+    }
+
+    /* Sayfa başlığı taşma önleme */
+    h1, h2, h3 {
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+
+    /* Ünite başlık ikonları */
+    .card-icon-wrap, .w-16.h-16 {
+        width: 2.5rem !important;
+        height: 2.5rem !important;
+    }
+
+    /* Soru/cevap paneli tam ekran */
+    #quiz-panel, .quiz-panel {
+        border-radius: 1rem !important;
+        padding: 1rem !important;
+    }
+
+    /* Flashcard tam genişlik */
+    .flashcard {
+        min-height: 180px !important;
+    }
+
+    /* Countdown blokları mobil */
+    .cd-num {
+        min-width: 60px !important;
+        height: 60px !important;
+        font-size: 1.5rem !important;
+        border-radius: 12px !important;
+    }
+    .cd-sep {
+        font-size: 1.5rem !important;
+    }
+
+    /* Subjects grid (index sayfası) */
+    .subjects-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Kart içeriği font boyutları */
+    .card-title {
+        font-size: 1.25rem !important;
+    }
+    .card-desc {
+        font-size: 0.8125rem !important;
+    }
+    .card-icon-wrap {
+        width: 3rem !important;
+        height: 3rem !important;
+        font-size: 1.25rem !important;
+    }
+
+    /* Üst bar aksiyon butonları arasındaki boşluk */
+    .top-actions {
+        gap: 6px !important;
+    }
+
+    /* Sayfa alt bilgisi (footer) mobilde göster */
+    .footer-note {
+        font-size: 0.7rem !important;
+        padding: 0.25rem 0.75rem !important;
+    }
+
+    /* Türkçe/Vatandaşlık ünite kartları */
+    .grid.grid-cols-2 {
+        grid-template-columns: 1fr !important;
+    }
+    .grid.sm\:grid-cols-2 {
+        grid-template-columns: 1fr !important;
+    }
+    .grid.md\:grid-cols-3 {
+        grid-template-columns: 1fr !important;
     }
 }
+
+/* ---- Very small phones: max 380px ---- */
+@media (max-width: 380px) {
+    .cd-num {
+        min-width: 52px !important;
+        height: 52px !important;
+        font-size: 1.25rem !important;
+    }
+    .logo-text {
+        display: none !important;
+    }
+    .top-bar, header {
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+    }
+}
+
 
 body.focus-mode .focus-controls {
     top: 30px; /* Header gidince yukarı çık */

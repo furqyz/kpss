@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
@@ -42,6 +42,7 @@
                     <a href="turkce.html" class="px-3 py-2 rounded-lg font-bold text-sm transition-colors text-slate-500 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 font-semibold">Türkçe</a>
                     <a href="cografya.html" class="px-3 py-2 rounded-lg font-bold text-sm transition-colors text-slate-500 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 font-semibold">Coğrafya</a>
                     <a href="vatandaslik.html" class="px-3 py-2 rounded-lg font-bold text-sm transition-colors bg-purple-50 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400">Vatandaşlık</a>
+                    <a href="guncel.html" class="px-3 py-2 rounded-lg text-slate-500 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 font-semibold text-sm transition-colors">Güncel</a>
                 </nav>
                 
                 <!-- Arama Kutusu -->
@@ -67,13 +68,31 @@
         <!-- Sidebar -->
         <aside class="w-full lg:w-72 shrink-0">
             <div class="sticky top-28 space-y-4">
+                <!-- Test Çöz Button -->
+                <a href="vatandaslik/test-coz.html" class="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-emerald-500 to-teal-500 text-white px-4 py-3.5 rounded-2xl font-bold shadow-lg shadow-emerald-200 dark:shadow-none hover:shadow-xl hover:-translate-y-1 transition-all duration-300 mb-2 group">
+                    <i class="fas fa-pencil text-lg group-hover:rotate-12 transition-transform"></i>
+                    <span>Test Çöz</span>
+                </a>
+
+                <!-- Soru / Cevap Button -->
+                <a href="vatandaslik_soru_cevap.html" class="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-violet-500 to-purple-600 text-white px-4 py-3.5 rounded-2xl font-bold shadow-lg shadow-violet-200 dark:shadow-none hover:shadow-xl hover:-translate-y-1 transition-all duration-300 mb-2 group">
+                    <i class="fas fa-clipboard-question text-lg group-hover:rotate-6 transition-transform"></i>
+                    <span>Soru / Cevap</span>
+                </a>
+
+                <!-- Kart Özet Button -->
+                <a href="vatandaslik_ozetleri.html" class="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-blue-500 to-indigo-600 text-white px-4 py-3.5 rounded-2xl font-bold shadow-lg shadow-blue-200 dark:shadow-none hover:shadow-xl hover:-translate-y-1 transition-all duration-300 mb-2 group">
+                    <i class="fas fa-book-open text-lg group-hover:rotate-6 transition-transform"></i>
+                    <span>Kart Özet</span>
+                </a>
+
                 <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden">
                     <button onclick="toggleSidebarSection('vatandaslikNav', this)" class="w-full text-xs font-bold text-slate-400 dark:text-slate-300 uppercase tracking-widest p-4 flex items-center justify-between hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors cursor-pointer">
                         <span class="flex items-center"><i class="fas fa-scale-balanced mr-2"></i> VATANDAŞLIK ÜNİTELERİ</span>
                         <i class="fas fa-chevron-down transition-transform duration-300 rotate-180" id="vatandaslikNav-chevron"></i>
                     </button>
                     <div class="px-3 pb-3">
-                        <nav id="vatandaslikNav" class="space-y-1.5 max-h-[80vh] overflow-y-auto pr-1.5 custom-scrollbar">
+                        <nav id="vatandaslikNav" class="space-y-1.5 max-h-[50vh] overflow-y-auto pr-1.5 custom-scrollbar">
                             <!-- Çıkmış Sorular -->
                             <div class="space-y-1 mt-2">
                                 <a href="vatandaslik/test-coz.html" class="w-full flex items-center justify-between bg-purple-50 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 px-3 py-3 rounded-xl font-semibold transition-transform hover:scale-[1.02] mb-1">
@@ -120,39 +139,59 @@
                     </div>
                     <div>
                         <p class="text-xs font-bold text-purple-600 dark:text-purple-400 uppercase tracking-widest">Çalışma Araçları</p>
-                        <h2 class="text-2xl font-black text-slate-900 dark:text-white">Vatandaşlık Çıkmış Sorular</h2>
+                        <h2 class="text-2xl font-black text-slate-900 dark:text-white">Vatandaşlık Çalışma Modülleri</h2>
                     </div>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 
                     <!-- Çıkmış Sorular Card -->
-                    <a href="vatandaslik/test-coz.html" class="group bg-white dark:bg-slate-800 rounded-3xl p-8 border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative overflow-hidden">
-                        <div class="absolute top-0 right-0 w-32 h-32 bg-purple-500/5 dark:bg-purple-500/10 rounded-bl-[100px] -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
-                        <div class="w-16 h-16 bg-purple-100 dark:bg-purple-900/40 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform relative z-10">
-                            <i class="fas fa-list-check text-purple-600 dark:text-purple-400 text-2xl"></i>
+                    <a href="vatandaslik/test-coz.html" class="group bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative overflow-hidden flex flex-col justify-between">
+                        <div>
+                            <div class="absolute top-0 right-0 w-24 h-24 bg-purple-500/5 dark:bg-purple-500/10 rounded-bl-[80px] -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+                            <div class="w-12 h-12 bg-purple-100 dark:bg-purple-900/40 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform relative z-10">
+                                <i class="fas fa-list-check text-purple-600 dark:text-purple-400 text-xl"></i>
+                            </div>
+                            <h3 class="font-extrabold text-slate-900 dark:text-white text-xl mb-3 relative z-10">Çıkmış Sorular</h3>
+                            <p class="text-slate-500 dark:text-slate-200 text-xs leading-relaxed mb-6 relative z-10">ÖSYM tarafından son 15 yılda sorulan tüm Vatandaşlık soruları, doğru cevaplar ve detaylı çözümlerle interaktif test.</p>
                         </div>
-                        <h3 class="font-extrabold text-slate-900 dark:text-white text-2xl mb-3 relative z-10">Çıkmış Sorular (Son 15 Yıl)</h3>
-                        <p class="text-slate-500 dark:text-slate-200 text-sm leading-relaxed mb-6 relative z-10">ÖSYM tarafından son 15 yılda sorulan tüm Vatandaşlık soruları, yeşil işaretli doğru cevaplar ve sarı çizili çözüm açıklamalarıyla interaktif test.</p>
-                        <div class="inline-flex items-center text-purple-600 dark:text-purple-400 font-bold relative z-10">
-                            <span>Hemen Çözmeye Başla</span>
+                        <div class="inline-flex items-center text-purple-600 dark:text-purple-400 text-sm font-bold relative z-10">
+                            <span>Testi Başlat</span>
                             <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform"></i>
                         </div>
                     </a>
 
-                    <!-- Konu Özetleri Card (Placeholder / Coming Soon) -->
-                    <div class="group bg-slate-100/50 dark:bg-slate-800/40 rounded-3xl p-8 border border-dashed border-slate-200 dark:border-slate-700 relative overflow-hidden flex flex-col justify-between">
+                    <!-- Soru / Cevap Card -->
+                    <a href="vatandaslik_soru_cevap.html" class="group bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative overflow-hidden flex flex-col justify-between">
                         <div>
-                            <div class="w-16 h-16 bg-slate-100 dark:bg-slate-800 rounded-2xl flex items-center justify-center mb-6">
-                                <i class="fas fa-lock text-slate-400 dark:text-slate-500 text-2xl"></i>
+                            <div class="absolute top-0 right-0 w-24 h-24 bg-violet-500/5 dark:bg-violet-500/10 rounded-bl-[80px] -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+                            <div class="w-12 h-12 bg-violet-100 dark:bg-violet-900/40 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform relative z-10">
+                                <i class="fas fa-clipboard-question text-violet-600 dark:text-violet-400 text-xl"></i>
                             </div>
-                            <h3 class="font-extrabold text-slate-400 dark:text-slate-500 text-2xl mb-3">Konu Özetleri</h3>
-                            <p class="text-slate-400 dark:text-slate-500 text-sm leading-relaxed mb-6">Vatandaşlık dersi konu anlatımları, kavram haritaları ve pratik KPSS ezber notları çok yakında buraya eklenecektir.</p>
+                            <h3 class="font-extrabold text-slate-900 dark:text-white text-xl mb-3 relative z-10">Soru / Cevap</h3>
+                            <p class="text-slate-500 dark:text-slate-200 text-xs leading-relaxed mb-6 relative z-10">Esra Güneş'in ders notlarından derlenen soru-cevap kartları ile interaktif aktif öğrenme ve ezber modülü.</p>
                         </div>
-                        <div class="inline-flex items-center text-slate-400 dark:text-slate-500 font-bold">
-                            <span>Pek Yakında Hizmetinizde</span>
+                        <div class="inline-flex items-center text-violet-600 dark:text-violet-400 text-sm font-bold relative z-10">
+                            <span>Kartları Çalıştır</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform"></i>
                         </div>
-                    </div>
+                    </a>
+
+                    <!-- Kart Özet Card -->
+                    <a href="vatandaslik_ozetleri.html" class="group bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative overflow-hidden flex flex-col justify-between">
+                        <div>
+                            <div class="absolute top-0 right-0 w-24 h-24 bg-blue-500/5 dark:bg-blue-500/10 rounded-bl-[80px] -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+                            <div class="w-12 h-12 bg-blue-100 dark:bg-blue-900/40 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform relative z-10">
+                                <i class="fas fa-book-open text-blue-600 dark:text-blue-400 text-xl"></i>
+                            </div>
+                            <h3 class="font-extrabold text-slate-900 dark:text-white text-xl mb-3 relative z-10">Kart Özet</h3>
+                            <p class="text-slate-500 dark:text-slate-200 text-xs leading-relaxed mb-6 relative z-10">Tüm vatandaşlık konularını, parça parça ve doğrudan bilgi özetleri şeklinde ezberlemeye yardımcı özet kartları.</p>
+                        </div>
+                        <div class="inline-flex items-center text-blue-600 dark:text-blue-400 text-sm font-bold relative z-10">
+                            <span>Özetleri İncele</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform"></i>
+                        </div>
+                    </a>
 
                 </div>
             </div>
@@ -161,7 +200,7 @@
     </div>
 
     <script>
-        if (localStorage.getItem('dark-mode') === 'true') document.documentElement.classList.add('dark');
+        if (localStorage.getItem('darkMode') === 'true' || localStorage.getItem('dark-mode') === 'true') document.documentElement.classList.add('dark');
         
         function toggleSidebarSection(id, btn) {
             const nav = document.getElementById(id);
@@ -173,3 +212,5 @@
     <script src="assets/js/script.js"></script>
 </body>
 </html>
+
+

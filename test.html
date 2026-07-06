@@ -8,7 +8,7 @@
     <script>
         // Dark mode init – runs before paint to avoid flash
         (function(){
-            const d = localStorage.getItem('dark-mode');
+            const d = localStorage.getItem('dark-mode') || localStorage.getItem('darkMode');
             if(d==='true'||(d===null&&window.matchMedia('(prefers-color-scheme: dark)').matches))
                 document.documentElement.classList.add('dark');
         })();
@@ -101,3 +101,5 @@
 <script src="assets/js/test.js"></script>
 </body>
 </html>
+
+
