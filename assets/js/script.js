@@ -17,6 +17,96 @@ function toggleSidebarSection(id, btn) {
 })();
 
 document.addEventListener('DOMContentLoaded', () => {
+    // ─── MOBİL NAVİGASYON ENHANCER ───────────────────────────────────────────────
+    (function() {
+        const pathname = window.location.pathname.toLowerCase();
+        const isSubDir = pathname.includes('/unitler/') || 
+                         pathname.includes('/turkce/') || 
+                         pathname.includes('/cografya/') ||
+                         pathname.includes('/vatandaslik/') ||
+                         pathname.includes('\\cografya\\') ||
+                         pathname.includes('\\unitler\\') ||
+                         pathname.includes('\\turkce\\') ||
+                         pathname.includes('\\vatandaslik\\');
+        const prefix = isSubDir ? '../' : '';
+
+        // 1. Logo ve başlığı tıklanabilir yap (Ana Sayfa Linki)
+        const headerContainer = document.querySelector('header > div');
+        if (headerContainer) {
+            const titleContainer = headerContainer.firstElementChild;
+            if (titleContainer && titleContainer.tagName === 'DIV' && !titleContainer.querySelector('a')) {
+                // Sadece başlığında KPSS yazan standart ders/ünite header'larını modifiye et
+                const h1 = titleContainer.querySelector('h1');
+                const hasKPSS = h1 && h1.textContent.includes('KPSS');
+                if (hasKPSS) {
+                    const homeLink = document.createElement('a');
+                    homeLink.href = prefix + 'index.html';
+                    homeLink.className = 'flex items-center space-x-3 md:space-x-4 hover:opacity-90 transition-opacity cursor-pointer';
+                    homeLink.innerHTML = titleContainer.innerHTML;
+                    
+                    const iconBox = homeLink.querySelector('div');
+                    if (iconBox) {
+                        iconBox.className = iconBox.className.replace('p-2.5', 'p-2 md:p-2.5');
+                        const icon = iconBox.querySelector('i');
+                        if (icon) icon.className = icon.className.replace('text-lg', 'text-base md:text-lg');
+                    }
+                    if (h1) {
+                        const newH1 = homeLink.querySelector('h1');
+                        if (newH1) newH1.className = newH1.className.replace('text-2xl', 'text-xl md:text-2xl');
+                    }
+                    
+                    headerContainer.replaceChild(homeLink, titleContainer);
+                }
+            }
+        }
+
+        // 2. Mobil yatay kaydırılabilir ders menüsünü enjekte et
+        const header = document.querySelector('header');
+        if (header && !header.querySelector('.mobile-nav-bar')) {
+            const h1 = header.querySelector('h1');
+            const hasKPSS = h1 && h1.textContent.includes('KPSS');
+            if (hasKPSS) {
+                header.className = header.className.replace('py-4', 'py-3 md:py-4');
+                
+                const activeClass = "px-3 py-1.5 rounded-xl font-bold text-xs transition-colors";
+                const inactiveClass = "px-3 py-1.5 rounded-xl font-bold text-xs text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-200 transition-colors";
+                
+                const isTarih = pathname.includes('tarih');
+                const isTurkce = pathname.includes('turkce');
+                const isCografya = pathname.includes('cografya');
+                const isVatandaslik = pathname.includes('vatandaslik');
+                const isGuncel = pathname.includes('guncel');
+                
+                const homeActive = !isTarih && !isTurkce && !isCografya && !isVatandaslik && !isGuncel;
+                
+                const mobileNav = document.createElement('div');
+                mobileNav.className = 'mobile-nav-bar lg:hidden mt-3 overflow-x-auto no-scrollbar scroll-smooth w-full';
+                mobileNav.innerHTML = `
+                    <div class="flex items-center space-x-2 whitespace-nowrap px-2 pb-1">
+                        <a href="${prefix}index.html" class="${homeActive ? activeClass + ' bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400' : inactiveClass}">
+                            <i class="fas fa-home mr-1"></i>Ana Sayfa
+                        </a>
+                        <a href="${prefix}tarih.html" class="${isTarih ? activeClass + ' bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400' : inactiveClass}">Tarih</a>
+                        <a href="${prefix}turkce.html" class="${isTurkce ? activeClass + ' bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400' : inactiveClass}">Türkçe</a>
+                        <a href="${prefix}cografya.html" class="${isCografya ? activeClass + ' bg-emerald-50 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400' : inactiveClass}">Coğrafya</a>
+                        <a href="${prefix}vatandaslik.html" class="${isVatandaslik ? activeClass + ' bg-purple-50 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400' : inactiveClass}">Vatandaşlık</a>
+                        <a href="${prefix}guncel.html" class="${isGuncel ? activeClass + ' bg-orange-50 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400' : inactiveClass}">Güncel</a>
+                    </div>
+                `;
+                
+                header.appendChild(mobileNav);
+                
+                // Auto-scroll active item into view horizontally
+                setTimeout(() => {
+                    const activeItem = mobileNav.querySelector('.bg-indigo-50, .bg-rose-50, .bg-emerald-50, .bg-purple-50, .bg-orange-50');
+                    if (activeItem) {
+                        activeItem.scrollIntoView({ behavior: 'auto', block: 'nearest', inline: 'center' });
+                    }
+                }, 100);
+            }
+        }
+    })();
+
     const toggleBtn = document.getElementById('dark-mode-toggle');
 
     // Sync theme state on load

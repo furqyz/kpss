@@ -583,5 +583,280 @@ const tarihZorKartlari = [
     "deneme": 25,
     "title": "Deneme 25 - Soru 14 Bilgi Özeti",
     "content": "Sorumuzun doğru cevabı Agememnon’dur. Agememnon; kardeşi Menelaos’un eşi Hellen’in Truva Prensi Paris ta- rafından kaçırılması üzerine Truva’ya karşı başlatılan se- ferde orduları komuta etmiştir. Diğer seçeneklere bakacak olursak; Goben ve Breslau: I. Dünya Savaşı sırasında Almanya’dan satın alınan Yavuz ve Midilli adları verilen gemilerdir. Malaya: Padişah Vahdettin’in binerek ülkeyi terkettiği İngiliz gemisidir. Nusrat: Çanakkale Savaşları sırasında boğaza mayın döşeyen Osmanlı gemisidir."
+  },
+  {
+    "deneme": "1. Ünite",
+    "title": "Kök Türkler ve Bizans İttifakı",
+    "content": "Kök Türk Devleti, dünyaca ünlü İpek Yolu'nun kontrolünü tamamen ele geçirebilmek amacıyla Bizans İmparatorluğu ile diplomatik bir ittifak kurmuş ve bu ittifak doğrultusunda Sasanilerle savaşmıştır."
+  },
+  {
+    "deneme": "1. Ünite",
+    "title": "Türklerde Askerlik ve Ordu Yapısı",
+    "content": "Asya Hun Devleti, Kök Türkler ve Kırgızlar \"ordu-millet\" anlayışını tavizsiz bir şekilde benimsemişlerdir; bu doğrultuda ordularında asla paralı askerlere yer vermemişler ve askerliği hiçbir zaman ayrı bir \"meslek\" olarak görmemişlerdir."
+  },
+  {
+    "deneme": "1. Ünite",
+    "title": "Ötüken Başkenti",
+    "content": "Asya Hun Devleti, Kök Türkler ve Kırgızlar devlet yönetim merkezi ve kutsal başkent olarak Ötüken şehrini ortaklaşa kullanmışlardır."
+  },
+  {
+    "deneme": "1. Ünite",
+    "title": "Türklerin Dini İnançları",
+    "content": "Asya Hun Devleti ile Kök Türklerin tamamı Gök Tengri dinine inanırken, Kırgızların ise tarihsel süreçte sadece bir bölümü İslamiyet'i seçmiştir."
+  },
+  {
+    "deneme": "1. Ünite",
+    "title": "Biruni ve Eseri",
+    "content": "Matematik, fizik, coğrafya ve astronomi gibi temel bilim dallarında devasa eserler yazan ünlü Türk-İslam bilgini Biruni, Gazneliler Devleti bünyesinde bilimsel araştırmalar yürütmüş ve en önemli kaynaklarından biri olan **Kitabü't-Tefhim** adlı eseri kaleme almıştır."
+  },
+  {
+    "deneme": "1. Ünite",
+    "title": "Farabi (Muallim-i Sani)",
+    "content": "Felsefe, mantık ve daha birçok farklı bilim dalında derinlikli eserler veren İslam düşünürü Farabi, dünya bilim tarihinde **\"Muallim-i Sani\" (İkinci Öğretmen)** unvanıyla tanınmaktadır."
+  },
+  {
+    "deneme": "1. Ünite",
+    "title": "Harezmi ve Matematik Devrimi",
+    "content": "Cebir biliminin mutlak kurucusu kabul edilen Harezmi, matematikte \"gerçek sıfır\" sayısını bulan ilk kişidir; günümüzde bilgisayar biliminde kullanılan **\"Algoritma\"** tabiri de doğrudan onun adından türetilerek literatüre geçmiştir."
+  },
+  {
+    "deneme": "1. Ünite",
+    "title": "İbn-i Sina (Avicenna)",
+    "content": "Batı dünyasında **\"Avicenna\"** adıyla şöhret kazanan İbn-i Sina, tıp alanında o kadar ileri düzeyde kitaplar yazmıştır ki, bu eserler Avrupa üniversitelerinde yüzlerce yıl boyunca temel kaynak tıp kitabı olarak okutulmuştur."
+  },
+  {
+    "deneme": "1. Ünite",
+    "title": "Ömer Hayyam ve Celali Takvimi",
+    "content": "Büyük Selçuklu döneminde matematik ve astronomi bilimleriyle yoğun olarak ilgilenen Ömer Hayyam, devlet için **Celali takviminin** oluşturulmasını sağlamış; bilimsel yönünün yanı sıra edebiyatta **\"rubailer\"** adıyla bilinen dünyaca ünlü şiirleri yazmıştır."
+  },
+  {
+    "deneme": "2. Ünite",
+    "title": "İlk Denizci Türk Beyliği",
+    "content": "İzmir ve çevresinde kurulan, doğrudan denizcilik ve tersanecilik faaliyetleriyle ilgilenen tarihteki ilk Türk siyasi teşekkülü **Çaka Beyliği**'dir."
+  },
+  {
+    "deneme": "2. Ünite",
+    "title": "Saltuklular",
+    "content": "Anadolu'da Malazgirt Savaşı sonrası kurulan ilk Türk beyliği unvanına sahip olan Saltuklular, 1072 yılında Erzurum merkezli olarak kurulmuştur."
+  },
+  {
+    "deneme": "2. Ünite",
+    "title": "Mengücekliler",
+    "content": "Anadolu'nun en eski ve görkemli yapılarından biri olan, UNESCO koruması altındaki dünyaca ünlü **Divriği Ulu Cami**, Mengücekliler beyliğine ait mimari bir eserdir."
+  },
+  {
+    "deneme": "2. Ünite",
+    "title": "Artuklular ve El-Cezeri",
+    "content": "Hasankeyf, Mardin ve Harput olmak üzere üç ana kol halinde egemenlik süren Artuklular, devasa **Malabadi Köprüsü**'nü inşa etmişlerdir; ayrıca sibernekin kurucusu sayılan büyük bilim insanı **El-Cezeri** de uzun yıllar bu beyliğin himayesi altında bilimsel çalışmalarını yürütmüştür."
+  },
+  {
+    "deneme": "2. Ünite",
+    "title": "Danişmentliler ve Yağıbasan",
+    "content": "Sivas merkezli olarak kurulan Danişmentliler, Anadolu'daki ilk medrese olma özelliğini taşıyan, Tokat'ın Niksar ilçesinde bulunan tarihi **Yağıbasan Medresesi**'ni inşa etmişlerdir."
+  },
+  {
+    "deneme": "3. Ünite",
+    "title": "Gâzıyân-ı Rum",
+    "content": "Osmanlı Devleti'nin kuruluş sürecinde Anadolu'nun fethine doğrudan aktif olarak katılan, sınır boylarında gaza ve cihat ideolojisiyle savaşan askeri/sosyal gruptur."
+  },
+  {
+    "deneme": "3. Ünite",
+    "title": "Abdalan-ı Rum",
+    "content": "Fethedilen yeni bölgelerin ve Balkanların İslamlaşmasında, Türk kültürünün buralara kök salmasında dervişlik ve mutasavvıflık anlayışıyla manevi nüfuz kuran derviş zümresidir."
+  },
+  {
+    "deneme": "3. Ünite",
+    "title": "Bâcıyan-ı Rum",
+    "content": "Osmanlı'nın kuruluş döneminde Anadolu'da askeri, ekonomik ve sosyal olarak örgütlenen tarihi kadın topluluğudur; bu yapı ünlü Ahi teşkilatının doğrudan kadın kolu olarak da kabul edilmektedir."
+  },
+  {
+    "deneme": "3. Ünite",
+    "title": "Ahiyân-ı Rum",
+    "content": "Şehirlerde ekonomik hayatı düzenleyen, esnaf ve zanaatkârlardan oluşan güçlü topluluktur; bu örgütler Osmanlı'nın devletleşme aşamasında Anadolu'nun hızlıca Türkleşmesinde ve İslamlaşmasında çok büyük roller oynamıştır."
+  },
+  {
+    "deneme": "3. Ünite",
+    "title": "Osmanlı Kadı Teşkilatı",
+    "content": "Osmanlı'da kadılar, kazaskerin atamasıyla eyalet, sancak ve kazalarda merkezi otoriteyi temsil etmek üzere görevlendirilmiştir. Kadılar İslam hukukuna göre mahkemelerde davaları yöneten birer yargıç olmanın yanı sıra, görev yaptıkları bölgelerde idari yöneticilik, noterlik ve belediye işlerini de üstlenmişlerdir."
+  },
+  {
+    "deneme": "3. Ünite",
+    "title": "Devşirmelerin Eğitimi",
+    "content": "Kul sistemi ve yeniçeri ocağı için fethedilen gayrimüslim topraklardan toplanan devşirme çocuklar, askeri ve idari kariyerlerinin ilk temel eğitimlerini **Acemioğlanlar Ocağı**'nda alırlardı."
+  },
+  {
+    "deneme": "3. Ünite",
+    "title": "Osmanlı Millet Sistemi",
+    "content": "Osmanlı İmparatorluğu'nun toplumu bir arada tutmak için uyguladığı bu strateji, insanları etnik kökenlerine veya ırklarına göre değil, tamamen bağlı oldukları **dini inançlara ve mezheplere** göre gruplandıran bir yönetim sistemidir."
+  },
+  {
+    "deneme": "3. Ünite",
+    "title": "İstimâlet Politikası",
+    "content": "Kelime anlamı \"gönül alma\" olan istimâlet, Osmanlı'nın fethedilen yeni topraklarda kalıcı egemenlik kurmak amacıyla uyguladığı genel hoşgörü politikasıdır. Bu sistem uyarınca özellikle gayrimüslim yerel halka tam bir dini serbestlik tanınmış, can ve mal güvenlikleri devlet güvencesi altına alınmıştır."
+  },
+  {
+    "deneme": "3. Ünite",
+    "title": "Gedik Sistemi",
+    "content": "Osmanlı ticari hayatında, esnaf ve zanaatkârların şehirlerde dükkân açabilmeleri, o mesleği icra edebilmeleri için devlet ve lonca tarafından kendilerine verilen resmi dükkân işletme/izin belgesidir."
+  },
+  {
+    "deneme": "4. Ünite",
+    "title": "Sırpsındığı Savaşı (1364)",
+    "content": "Osmanlı Devleti ile Haçlı ittifakı arasında tarihte gerçekleşen ilk savaştır; Osmanlı'nın kesin zaferiyle sonuçlanan bu savaşın ardından Edirne resmi başkent ilan edilmiştir."
+  },
+  {
+    "deneme": "4. Ünite",
+    "title": "Çirmen Savaşı (1371)",
+    "content": "I. Murat Dönemi'nde Sırp komutasındaki büyük orduya karşı kazanılan önemli bir zaferdir; bu muharebe tarihi kaynaklarda **Meriç Muharebesi** ismiyle de anılmaktadır."
+  },
+  {
+    "deneme": "4. Ünite",
+    "title": "I. Kosova Savaşı (1389)",
+    "content": "I. Murat komutasında Haçlı ordusuna karşı yapılan büyük meydan muharebesidir; Osmanlı ordusu **tarihte ilk kez topu askeri alanda bu savaşta kullanmıştır**. Savaşın Osmanlı lehine sonuçlanmasının hemen ardından I. Murat, savaş meydanını gezerken yaralı bir Sırp soylusu olan **Miloş Obiliç** tarafından sinsice şehit edilmiştir."
+  },
+  {
+    "deneme": "4. Ünite",
+    "title": "Kafes Usulü ve Veraset Sistemi Değişimi",
+    "content": "III. Mehmet ve I. Ahmet Dönemi'nden itibaren şehzadelerin devlet tecrübesi kazanması için sancaklara gönderilmesi usulüne tamamen son verilmiştir. Bu doğrultuda I. Ahmet, sancağa çıkmayan ve sarayda **kafes usulüne** göre yetişerek doğrudan tahta çıkan ilk padişah olmuştur."
+  },
+  {
+    "deneme": "5. Ünite",
+    "title": "XIX. ve XX. Yüzyıl Sömürgeci İşgalleri",
+    "content": "Sanayi Devrimi sonrası ham madde ve pazar arayışına giren sömürgeci büyük devletlerden İngiltere, Osmanlı toprağı olan **Mısır ve Kıbrıs**'ı; Fransa ise **Tunus, Fas ve Cezayir**'i resmen işgal etmiştir. İtalya ise sömürge hedefiyle doğrudan **Trablusgarp**'ı işgal etmiştir."
+  },
+  {
+    "deneme": "5. Ünite",
+    "title": "Bulgaristan'ın Bağımsızlık Süreci",
+    "content": "Bulgarlar, 1877-1878 Osmanlı-Rus Savaşı (93 Harbi) sonrasında imzalanan Berlin Antlaşması ile önce iç işlerinde özerk bir statü kazanmış; ardından Osmanlı'da 1908 yılında meydana gelen II. Meşrutiyet iç politik karışıklıklarından faydalanarak **milliyetçilik** fikir akımı doğrultusunda bağımsızlığını ilan etmiştir."
+  },
+  {
+    "deneme": "5. Ünite",
+    "title": "Çarlık Rusya'sının Tarihi Emelleri",
+    "content": "Rusya'nın XVIII. yüzyılın başlarından itibaren dış politikasını şekillendiren temel hedefleri şunlardır: Sıcak denizler olan Karadeniz ve Akdeniz'e ulaşmak (güneye doğru yayılma), Boğazları ve İstanbul'u ele geçirmek, Balkanlar'daki Ortodoks tebaayı **Panslavizm** politikasıyla himaye ederek Osmanlı'yı içeriden parçalamak."
+  },
+  {
+    "deneme": "5. Ünite",
+    "title": "Boğazlar Sorunu ve Hünkâr İskelesi (1833)",
+    "content": "Osmanlı Devleti, kendi iç isyanı olan Mısır Valisi Kavalalı Mehmet Ali Paşa tehdidine karşı Rusya'dan acil siyasi ve askeri destek arayışına girmiş ve Rusya ile **Hünkâr İskelesi Antlaşması**'nı imzalamıştır. Bu antlaşma maddeleri uyarınca Rusya Boğazlar üzerinde büyük söz hakkı elde etmiş ve tarihte uluslararası bir **\"Boğazlar Sorunu\"** resmen ortaya çıkmıştır."
+  },
+  {
+    "deneme": "6. Ünite",
+    "title": "Mekteb-i Tıbbiye (1827)",
+    "content": "II. Mahmut tarafından batılı tarzda açılan askeri tıp okuludur; bu kurum aynı zamanda Osmanlı Devleti ve modern Türkiye tarihinin **ilk modern tıp okulu** olma özelliğine sahiptir."
+  },
+  {
+    "deneme": "6. Ünite",
+    "title": "Darü'l Muallimin (1848)",
+    "content": "Sultan Abdülmecid Dönemi'nde, modernleşen okulların öğretmen ihtiyacını karşılamak amacıyla açılan Osmanlı'nın **ilk erkek öğretmen okulu**dur."
+  },
+  {
+    "deneme": "6. Ünite",
+    "title": "Mekteb-i Harbiye (1834)",
+    "content": "II. Mahmut Dönemi'nde, yeni kurulan batılı tarzda modern *Asakir-i Mansure-i Muhammediye* ordusunun eğitimli subay ihtiyacını karşılamak amacıyla açılan kara subay okuludur."
+  },
+  {
+    "deneme": "6. Ünite",
+    "title": "Sanayi-i Nefise Mektebi (1882)",
+    "content": "II. Abdülhamit Dönemi'nde ünlü Türk ressam ve arkeolog **Osman Hamdi Bey** tarafından kurulan, ülkenin ilk modern güzel sanatlar okuludur."
+  },
+  {
+    "deneme": "7. Ünite",
+    "title": "Mustafa Kemal'in Eğitim Hayatı",
+    "content": "Mustafa Kemal, askeri lise eğitimini Makedonya'daki **Manastır Askeri İdadisi**'nde tamamlamış; yüksek askeri eğitimi olan Harp Akademisi'ni ise **İstanbul**'da okuyarak mezun olmuştur."
+  },
+  {
+    "deneme": "7. Ünite",
+    "title": "Mustafa Kemal'in Savaş Öncesi Askeri Görevleri",
+    "content": "Mustafa Kemal, 1913-1915 yılları arasında Bulgaristan'ın başkenti **Sofya**'da Osmanlı elçiliğinde *askeri ataşe* (elçilik askeri danışmanı) olarak diplomatik görev yapmıştır. Ayrıca Eylül 1910'da Fransa'da düzenlenen büyük askeri tatbikat olan **Picardie Manevralarına** Osmanlı Devleti'ni temsilen katılmıştır."
+  },
+  {
+    "deneme": "7. Ünite",
+    "title": "Mustafa Kemal'in Savaş Dönemi Görevi",
+    "content": "Mustafa Kemal, I. Dünya Savaşı'nın son dönemlerinde Suriye Cephesi'nde düşman ilerleyişini durduran **Yıldırım Orduları Grup Komutanlığı** görevini başarıyla yürütmüştür."
+  },
+  {
+    "deneme": "7. Ünite",
+    "title": "Sömürgecilik ve Bloklaşma",
+    "content": "İtalya 1870'te, Almanya ise 1871'de siyasi birliklerini diğer devletlere göre çok geç tamamlayarak sanayileri için ham madde ve pazar arayışına girmişlerdir. Özellikle Almanya'nın İngiliz sömürgelerine göz dikmesi Avrupa'da hızlı silahlanmaya, devletlerin bloklaşmasına yol açmış ve I. Dünya Savaşı'nın patlak vermesine neden olmuştur."
+  },
+  {
+    "deneme": "7. Ünite",
+    "title": "I. Dünya Savaşı Cephe Sınıflandırması",
+    "content": "Osmanlı Devleti'nin savaştığı cepheler üç gruptur:"
+  },
+  {
+    "deneme": "7. Ünite",
+    "title": "Taarruz Cepheleri",
+    "content": "Kafkas ve Kanal cepheleridir."
+  },
+  {
+    "deneme": "7. Ünite",
+    "title": "Savunma Cepheleri",
+    "content": "Suriye-Filistin, Hicaz-Yemen, Çanakkale ve Irak cepheleridir."
+  },
+  {
+    "deneme": "7. Ünite",
+    "title": "Yardım Amaçlı Cepheler",
+    "content": "Sınır dışındaki müttefiklere destek için asker gönderilen Galiçya, Makedonya ve Romanya cepheleridir. Osmanlı Devleti özellikle Galiçya Cephesi'nde Alman ve Avusturya ordularına Rus ilerleyişini durdurmak amacıyla destek vermiştir."
+  },
+  {
+    "deneme": "8. Ünite",
+    "title": "Amasya Görüşmeleri ve Siyasi Tanınma",
+    "content": "Temsil Heyeti Başkanı Mustafa Kemal ile Osmanlı Hükümeti adına Bahriye Nazırı Salih Paşa arasında yapılan Amasya Görüşmeleri sonucunda, İstanbul Hükümeti Milli Mücadele Hareketi'ni ve Temsil Heyeti'ni **resmen ve hukuken tanıdığını** ilan etmiştir."
+  },
+  {
+    "deneme": "8. Ünite",
+    "title": "Celal Bayar (Galip Hoca)",
+    "content": "Milli Mücadele döneminde Ege bölgesindeki direnişi örgütlemek, halkın güvenini kazanarak kurtuluş hareketini yaymak amacıyla **\"Galip Hoca\"** takma adını (maskesini) kullanarak köy köy gezen ve faaliyet yürüten kişi Celal Bayar'dır. Mustafa Kemal, ünlü eseri *Nutuk*'ta ondan övgüyle bahsetmiştir."
+  },
+  {
+    "deneme": "8. Ünite",
+    "title": "Gümrü Antlaşması (3 Aralık 1920)",
+    "content": "Doğu Cephesi komutanı Kazım Karabekir'in Ermenileri büyük bir yenilgiye uğratmasıyla imzalanan bu antlaşma, **TBMM'nin uluslararası alanda imzaladığı ilk resmi antlaşmadır**. Bu antlaşma ile Ermenistan, Misakımilli'yi ve TBMM'nin varlığını resmen tanıyan ve Sevr Antlaşması'ndaki tüm haksız toprak iddialarından vazgeçen tarihteki ilk devlet olmuştur."
+  },
+  {
+    "deneme": "8. Ünite",
+    "title": "Osmanlı'nın Hukuken Sona Ermesi",
+    "content": "Osmanlı Devleti, Mudanya Ateşkes Antlaşması ile hukuken resmen sona ermiştir."
+  },
+  {
+    "deneme": "8. Ünite",
+    "title": "Tevhid-i Tedrisat Kanunu (3 Mart 1924)",
+    "content": "Cumhuriyetin ilanından sonra çıkarılan bu öğrenim birliği kanunu ile ülkedeki dini, yabancı ve azınlık okulları dahil tüm eğitim kurumları doğrudan Milli Eğitim Bakanlığı'na bağlanmıştır. Böylece eğitimde çok başlılığa (ikiliklere) son verilerek laik, çağdaş ve milli bir eğitim sisteminin temelleri atılmıştır."
+  },
+  {
+    "deneme": "8. Ünite",
+    "title": "Türk Medeni Kanunu (1926)",
+    "content": "İsviçre Medeni Kanunu esas alınarak hazırlanan bu devrimsel kanunla, Osmanlı'nın dini hukuk kitabı olan **Mecelle tamamen yürürlükten kaldırılmış** ve şeri (kadı) mahkemeler resmen kapatılmıştır. Kanunla kadınlara mirastan eşit pay alma, mahkemede şahitlik yapma ve istediği meslekte özgürce çalışabilme gibi toplumsal ve ekonomik haklar verilerek tam bir kadın-erkek eşitliği hedeflenmiştir."
+  },
+  {
+    "deneme": "8. Ünite",
+    "title": "Kadınların Siyasi Hakları",
+    "content": "Türkiye'de kadınlara seçme ve seçilme hakkı kademeli verilmiştir; kadınlar **belediye seçimlerine katılma hakkını 1930'da**, genel seçimlerde **milletvekili adayı olma hakkını ise 1934'te** anayasa eklenen maddelerle kazanmışlardır."
+  },
+  {
+    "deneme": "8. Ünite",
+    "title": "İlköğretimin Tarihsel Süreci",
+    "content": "Kız ve erkek ayrımı yapılmadan ilköğretimin herkese zorunlu ve parasız olması kuralı ilk kez Osmanlı'da II. Mahmut Dönemi'nde taşrada uygulanmaya başlanmış, ardından Osmanlı'nın ilk anayasası olan *Kanun-u Esasi*'de de yer almıştır."
+  },
+  {
+    "deneme": "9. Ünite",
+    "title": "Atatürk Dönemi Çok Taraflı Dış Politika",
+    "content": "Yeni Türk Devleti sınır güvenliğini korumak ve dünya barışına katkı sunmak için şu uluslararası adımları atmıştır:"
+  },
+  {
+    "deneme": "9. Ünite",
+    "title": "Meiji Restorasyonu (Japonya)",
+    "content": "Japonya'da XIX. yüzyılın sonlarında İmparator Mutsuhito liderliğinde başlayan modernleşme dönemidir. Bu kapsamda ülkede yüzyıllardır süren feodal şogunluk (derebeylik) sistemi tamamen yıkılmış, merkezi yönetim güçlendirilmiş, batılı tarzda modern hukuk, ordu ve eğitim sistemi kurularak hızlıca sanayileşme sağlanmış ve sınıflar arası farklar kaldırılarak demokratik haklar genişletilmiştir."
+  },
+  {
+    "deneme": "9. Ünite",
+    "title": "Kıbrıs Sorunu ve Enosis",
+    "content": "Yunanistan, 1950'lerden itibaren Kıbrıs adasını tamamen kendi topraklarına katıp ilhak etmek amacıyla tarihi **\"Enosis\"** planını devreye sokarak Birleşmiş Milletler nezdinde diplomatik girişimlerde bulunmuştur."
+  },
+  {
+    "deneme": "9. Ünite",
+    "title": "Kıbrıs Barış Harekâtı (1974)",
+    "content": "Adadaki Rum milliyetçilerinin Kıbrıslı Türkleri bölgeden uzaklaştırmak amacıyla yaptıkları katliamlar ve uluslararası antlaşmaları çiğnemeleri üzerine, Türkiye garantörlük hakkını kullanarak **1974 yılında adadaki Türklerin can güvenliğini sağlamak amacıyla Kıbrıs Barış Harekâtı**'nı askeri olarak düzenlemiştir."
   }
 ];
