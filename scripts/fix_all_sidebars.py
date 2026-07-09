@@ -94,8 +94,14 @@ flat_links = [
 ]
 
 def generate_sidebar(current_filename, prefix=""):
-    sidebar = '''        <aside class="w-full lg:w-72 shrink-0">
+    sidebar = f'''        <aside class="w-full lg:w-72 shrink-0">
             <div class="sticky top-28 space-y-4">
+                <!-- Yazım Kartları Butonu -->
+                <a href="{prefix}yazim-kartlari.html" class="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-rose-500 to-pink-600 text-white px-4 py-3.5 rounded-2xl font-bold shadow-lg shadow-rose-200 dark:shadow-none hover:shadow-xl hover:-translate-y-1 transition-all duration-300 mb-2 group">
+                    <i class="fas fa-gamepad text-lg group-hover:rotate-12 transition-transform"></i>
+                    <span>Yazım Kartları (D/Y)</span>
+                </a>
+
                 <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden">
                     <button onclick="toggleSidebarSection('turkceNav', this)" class="w-full text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest p-4 flex items-center justify-between hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors cursor-pointer">
                         <span class="flex items-center"><i class="fas fa-language mr-2"></i> TÜRKÇE ÜNİTELERİ</span>

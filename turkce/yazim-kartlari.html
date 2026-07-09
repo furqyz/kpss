@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yazım Kuralları Kartları (Doğru mu? Yanlış mı?) - KPSS Türkçe</title>
+    <script>(function(){const d=localStorage.getItem('dark-mode')||localStorage.getItem('darkMode');if(d==='true'||(d===null&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')})();</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .card-scene { perspective: 1200px; }
+        .card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+        .card-inner.flipped { transform: rotateY(180deg); }
+        .card-face {
+            position: absolute;
+            inset: 0;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .card-back { transform: rotateY(180deg); }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 min-h-screen transition-colors duration-300">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-100 dark:border-slate-800 transition-colors">
+        <div class="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="yazim-kurallari.html" class="flex items-center gap-2 text-slate-500 dark:text-slate-300 hover:text-rose-600 dark:hover:text-rose-400 transition-colors font-semibold text-sm">
+                <i class="fas fa-arrow-left"></i><span>Yazım Kuralları Menüsüne Dön</span>
+            </a>
+            <span class="font-black text-slate-700 dark:text-slate-200 text-sm hidden sm:inline-flex items-center gap-1.5">
+                📝 Doğru mu? Yanlış mı?
+            </span>
+            <button id="darkToggle" class="p-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-all text-slate-500 dark:text-slate-200">
+                <i class="fas fa-moon dark:hidden text-lg"></i>
+                <i class="fas fa-sun hidden dark:block text-yellow-400 text-lg"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-2xl mx-auto px-4 py-8">
+        <!-- İlerleme & Skor -->
+        <div class="mb-6 flex flex-col gap-3">
+            <div class="flex justify-between items-center text-sm font-bold">
+                <span id="cardCounter" class="text-rose-600 dark:text-rose-400">1 / 91</span>
+                <div class="flex gap-4">
+                    <span id="scoreCorrect" class="text-emerald-600 dark:text-emerald-400"><i class="fas fa-check-circle"></i> 0 Doğru</span>
+                    <span id="scoreWrong" class="text-rose-500 dark:text-rose-400"><i class="fas fa-times-circle"></i> 0 Yanlış</span>
+                </div>
+            </div>
+            <div class="h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="progressBar" class="h-full bg-gradient-to-r from-rose-500 to-pink-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <!-- Kart Sahnesi -->
+        <div id="gameContainer">
+            <div class="card-scene h-72 md:h-80 w-full mb-8" id="cardScene">
+                <div class="card-inner w-full h-full" id="cardInner">
+                    
+                    <!-- KART ÖNÜ (Soru Hali) -->
+                    <div class="card-face bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-xl p-8 justify-between relative overflow-hidden">
+                        <div class="absolute -top-12 -left-12 w-24 h-24 bg-rose-500/5 dark:bg-rose-500/10 rounded-full"></div>
+                        <div class="text-[10px] font-black text-rose-500 dark:text-rose-400 uppercase tracking-widest bg-rose-50 dark:bg-rose-950/30 px-3 py-1.5 rounded-full z-10" id="cardCategory">
+                            YAZIM KURALI
+                        </div>
+                        <div class="w-full text-center my-auto px-4">
+                            <p class="text-xs text-slate-400 dark:text-slate-500 mb-2 uppercase tracking-wider font-semibold">Bu ifadenin yazımı doğru mudur, yanlış mıdır?</p>
+                            <h2 id="cardWord" class="text-3xl md:text-4xl font-extrabold text-slate-800 dark:text-white leading-relaxed select-all">hiçbir şey</h2>
+                        </div>
+                        <p class="text-xs text-slate-400 dark:text-slate-500 z-10 flex items-center gap-1.5 font-medium">
+                            <i class="fas fa-info-circle text-rose-500"></i> Alttaki butonlardan birini seçin.
+                        </p>
+                    </div>
+
+                    <!-- KART ARKASI (Açıklama Hali) -->
+                    <div class="card-back card-face bg-white dark:bg-slate-900 border-2 shadow-2xl p-6 justify-between overflow-y-auto" id="cardBackFace">
+                        <div class="w-full flex items-center justify-between border-b pb-3 mb-2 border-slate-100 dark:border-slate-800">
+                            <div class="flex items-center gap-2">
+                                <span id="resultBadge" class="text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full text-white"></span>
+                            </div>
+                            <span id="answerBadge" class="text-xs font-bold text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full"></span>
+                        </div>
+                        <div class="my-auto w-full text-center px-2 py-4">
+                            <div class="text-sm font-semibold text-slate-400 dark:text-slate-500 mb-1.5">TDK Kural Açıklaması:</div>
+                            <p id="cardExplanation" class="text-base md:text-lg font-bold text-slate-800 dark:text-slate-200 leading-relaxed max-w-xl mx-auto"></p>
+                        </div>
+                        <div class="w-full pt-2 flex justify-end">
+                            <button id="nextBtn" class="bg-rose-600 hover:bg-rose-700 active:scale-95 text-white font-bold text-sm px-6 py-3 rounded-xl transition-all shadow-lg shadow-rose-200 dark:shadow-none flex items-center gap-2">
+                                Sıradaki Kart <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Seçim Butonları -->
+            <div id="selectionBtns" class="flex gap-4 sm:gap-6 justify-center">
+                <button onclick="checkAnswer('Yanlış')" class="flex-1 max-w-[240px] flex flex-col sm:flex-row items-center justify-center gap-2 bg-gradient-to-r from-red-500 to-rose-600 hover:from-red-600 hover:to-rose-700 active:scale-95 text-white px-6 py-5 rounded-2xl font-extrabold text-lg transition-all shadow-xl shadow-rose-200 dark:shadow-none">
+                    <i class="fas fa-times text-xl"></i>
+                    <span>YANLIŞ</span>
+                </button>
+                <button onclick="checkAnswer('Doğru')" class="flex-1 max-w-[240px] flex flex-col sm:flex-row items-center justify-center gap-2 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 active:scale-95 text-white px-6 py-5 rounded-2xl font-extrabold text-lg transition-all shadow-xl shadow-emerald-200 dark:shadow-none">
+                    <i class="fas fa-check text-xl"></i>
+                    <span>DOĞRU</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Bitiş Ekranı -->
+        <div id="finishScreen" class="hidden bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-3xl p-8 md:p-12 text-center shadow-xl">
+            <div class="text-7xl mb-6" id="finishEmoji">🏆</div>
+            <h2 class="text-3xl font-extrabold text-slate-800 dark:text-white mb-2">Çalışma Tamamlandı!</h2>
+            <p class="text-slate-500 dark:text-slate-400 mb-6">91 yazım kuralları kartını başarıyla incelediniz.</p>
+            
+            <div class="grid grid-cols-2 gap-4 max-w-sm mx-auto mb-8">
+                <div class="bg-emerald-50 dark:bg-emerald-950/20 border border-emerald-100 dark:border-emerald-900/30 p-4 rounded-2xl">
+                    <div class="text-2xl font-black text-emerald-600 dark:text-emerald-400" id="finalCorrect">0</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400 font-semibold mt-1">Doğru Tahmin</div>
+                </div>
+                <div class="bg-rose-50 dark:bg-rose-950/20 border border-rose-100 dark:border-rose-900/30 p-4 rounded-2xl">
+                    <div class="text-2xl font-black text-rose-500 dark:text-rose-400" id="finalWrong">0</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400 font-semibold mt-1">Yanlış Tahmin</div>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="startFresh()" class="bg-rose-600 hover:bg-rose-700 active:scale-95 text-white font-extrabold px-8 py-4 rounded-2xl transition-all shadow-lg shadow-rose-200 dark:shadow-none flex items-center justify-center gap-2">
+                    <i class="fas fa-redo"></i> Yeniden Başla
+                </button>
+                <a href="yazim-kurallari.html" class="bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-extrabold px-8 py-4 rounded-2xl transition-all text-center flex items-center justify-center gap-2">
+                    <i class="fas fa-book"></i> Notlara Dön
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Veri Setini Yükle -->
+    <script src="../assets/js/yazimKurallariQuestions.js"></script>
+    <script>
+        // Dark Mode
+        document.getElementById('darkToggle').addEventListener('click',()=>{
+            document.documentElement.classList.toggle('dark');
+            localStorage.setItem('dark-mode',document.documentElement.classList.contains('dark'));
+        });
+
+        // Eyalet Değişkenleri
+        let deck = [];
+        let currentIndex = 0;
+        let correctCount = 0;
+        let wrongCount = 0;
+        let answered = false;
+
+        // Karıştırma Algoritması (Fisher-Yates)
+        function shuffle(array) {
+            let m = array.length, t, i;
+            while (m) {
+                i = Math.floor(Math.random() * m--);
+                t = array[m];
+                array[m] = array[i];
+                array[i] = t;
+            }
+            return array;
+        }
+
+        function startFresh() {
+            // Soruları karıştırarak yükle
+            if (typeof yazimKurallariQuestions !== 'undefined' && yazimKurallariQuestions.length > 0) {
+                deck = shuffle([...yazimKurallariQuestions]);
+            } else {
+                console.error("Yazım kuralları soruları yüklenemedi!");
+                return;
+            }
+            currentIndex = 0;
+            correctCount = 0;
+            wrongCount = 0;
+            answered = false;
+
+            document.getElementById('finishScreen').classList.add('hidden');
+            document.getElementById('gameContainer').classList.remove('hidden');
+            document.getElementById('scoreCorrect').innerHTML = `<i class="fas fa-check-circle"></i> 0 Doğru`;
+            document.getElementById('scoreWrong').innerHTML = `<i class="fas fa-times-circle"></i> 0 Yanlış`;
+            
+            showCard();
+        }
+
+        function showCard() {
+            answered = false;
+            const inner = document.getElementById('cardInner');
+            inner.style.transform = ''; // Clear inline transform so CSS rotateY can work!
+            inner.classList.remove('flipped');
+            document.getElementById('selectionBtns').style.pointerEvents = 'auto';
+            document.getElementById('selectionBtns').style.opacity = '1';
+
+            if (currentIndex >= deck.length) {
+                showFinish();
+                return;
+            }
+
+            const card = deck[currentIndex];
+            document.getElementById('cardCategory').textContent = card.kural_adi;
+            document.getElementById('cardWord').textContent = card.kelime_ifade;
+            document.getElementById('cardExplanation').textContent = card.kural_aciklamasi;
+
+            // İlerleme ve ProgressBar Güncelleme
+            document.getElementById('cardCounter').textContent = `${currentIndex + 1} / ${deck.length}`;
+            document.getElementById('progressBar').style.width = `${(currentIndex / deck.length) * 100}%`;
+        }
+
+        function checkAnswer(userChoice) {
+            if (answered) return;
+            answered = true;
+
+            const card = deck[currentIndex];
+            const isCorrectGuess = (userChoice === card.cevap);
+
+            // Butonları kilitle
+            document.getElementById('selectionBtns').style.pointerEvents = 'none';
+            document.getElementById('selectionBtns').style.opacity = '0.5';
+
+            // Skor güncelleme
+            if (isCorrectGuess) {
+                correctCount++;
+                document.getElementById('scoreCorrect').innerHTML = `<i class="fas fa-check-circle"></i> ${correctCount} Doğru`;
+                
+                // Başarı Rozeti
+                const rb = document.getElementById('resultBadge');
+                rb.className = "text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full text-white bg-emerald-500";
+                rb.innerHTML = `<i class="fas fa-check"></i> Doğru Tahmin!`;
+            } else {
+                wrongCount++;
+                document.getElementById('scoreWrong').innerHTML = `<i class="fas fa-times-circle"></i> ${wrongCount} Yanlış`;
+                
+                // Hata Rozeti
+                const rb = document.getElementById('resultBadge');
+                rb.className = "text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full text-white bg-rose-500";
+                rb.innerHTML = `<i class="fas fa-times"></i> Yanlış Tahmin!`;
+            }
+
+            // TDK Cevap badge
+            const ab = document.getElementById('answerBadge');
+            ab.textContent = `TDK'ye Göre: ${card.cevap.toUpperCase()}`;
+            ab.className = card.cevap === 'Doğru' 
+                ? "text-xs font-bold text-emerald-600 bg-emerald-50 dark:bg-emerald-950/20 px-3 py-1 rounded-full border border-emerald-100 dark:border-emerald-900/30"
+                : "text-xs font-bold text-rose-600 bg-rose-50 dark:bg-rose-950/20 px-3 py-1 rounded-full border border-rose-100 dark:border-rose-900/30";
+
+            // Kart Kenarlık Rengi
+            const backFace = document.getElementById('cardBackFace');
+            backFace.className = card.cevap === 'Doğru' 
+                ? "card-back card-face bg-white dark:bg-slate-900 border-2 border-emerald-500 shadow-2xl p-6 justify-between overflow-y-auto"
+                : "card-back card-face bg-white dark:bg-slate-900 border-2 border-rose-500 shadow-2xl p-6 justify-between overflow-y-auto";
+
+            // Kartı çevir
+            document.getElementById('cardInner').classList.add('flipped');
+        }
+
+        document.getElementById('nextBtn').addEventListener('click', () => {
+            currentIndex++;
+            const inner = document.getElementById('cardInner');
+            inner.style.opacity = '0';
+            
+            setTimeout(() => {
+                showCard();
+                inner.style.opacity = '1';
+            }, 200);
+        });
+
+        function showFinish() {
+            document.getElementById('gameContainer').classList.add('hidden');
+            document.getElementById('finishScreen').classList.remove('hidden');
+            document.getElementById('progressBar').style.width = '100%';
+            
+            document.getElementById('finalCorrect').textContent = correctCount;
+            document.getElementById('finalWrong').textContent = wrongCount;
+
+            const emoji = document.getElementById('finishEmoji');
+            if (correctCount > (deck.length * 0.85)) {
+                emoji.textContent = "🏆";
+            } else if (correctCount > (deck.length * 0.6)) {
+                emoji.textContent = "🥈";
+            } else {
+                emoji.textContent = "📚";
+            }
+        }
+
+        // Oyunu başlat
+        window.addEventListener('DOMContentLoaded', () => {
+            startFresh();
+        });
+    </script>
+</body>
+</html>

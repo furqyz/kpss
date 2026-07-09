@@ -65,10 +65,16 @@
     <div class="max-w-[1600px] mx-auto flex flex-col lg:flex-row gap-8 lg:gap-12 p-4 md:p-8 lg:px-12">
         
         <!-- Sidebar Navigation -->
-                                                                                        <aside class="w-full lg:w-72 shrink-0">
+                                                                                                                <aside class="w-full lg:w-72 shrink-0">
             <div class="sticky top-28 space-y-4">
+                <!-- Yazım Kartları Butonu -->
+                <a href="yazim-kartlari.html" class="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-rose-500 to-pink-600 text-white px-4 py-3.5 rounded-2xl font-bold shadow-lg shadow-rose-200 dark:shadow-none hover:shadow-xl hover:-translate-y-1 transition-all duration-300 mb-2 group">
+                    <i class="fas fa-gamepad text-lg group-hover:rotate-12 transition-transform"></i>
+                    <span>Yazım Kartları (D/Y)</span>
+                </a>
+
                 <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden">
-                    <button onclick="toggleSidebarSection('turkceNav', this)" class="w-full text-xs font-bold text-slate-400 dark:text-slate-300 uppercase tracking-widest p-4 flex items-center justify-between hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors cursor-pointer">
+                    <button onclick="toggleSidebarSection('turkceNav', this)" class="w-full text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest p-4 flex items-center justify-between hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors cursor-pointer">
                         <span class="flex items-center"><i class="fas fa-language mr-2"></i> TÜRKÇE ÜNİTELERİ</span>
                         <i class="fas fa-chevron-down transition-transform duration-300 rotate-180" id="turkceNav-chevron"></i>
                     </button>
@@ -84,9 +90,9 @@
                                     <i class="fas fa-chevron-down text-[10px] opacity-70 shrink-0 ml-2 mt-1 transition-transform " id="sesBilgisiSub-chevron"></i>
                                 </button>
                                 <div id="sesBilgisiSub" class="pl-7 pr-2 py-1 space-y-1 hidden">
-                                    <a href="ses-bilgisi-unluler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Ünlülerle İlgili Ses Olayları</a>
-                                    <a href="ses-bilgisi-unsuzler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Ünsüzlerle İlgili Ses Olayları</a>
-                                    <a href="ses-bilgisi-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
+                                    <a href="ses-bilgisi-unluler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Ünlülerle İlgili Ses Olayları</a>
+                                    <a href="ses-bilgisi-unsuzler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Ünsüzlerle İlgili Ses Olayları</a>
+                                    <a href="ses-bilgisi-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
                                 </div>
                             </div>
                             <!-- 2. Yazım Kuralları -->
@@ -99,12 +105,12 @@
                                     <i class="fas fa-chevron-down text-[10px] opacity-70 shrink-0 ml-2 mt-1 transition-transform rotate-180" id="yazimKurallariSub-chevron"></i>
                                 </button>
                                 <div id="yazimKurallariSub" class="pl-7 pr-2 py-1 space-y-1 ">
-                                    <a href="yazim-kurallari-buyuk-harf.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Büyük Harflerin Yazımı</a>
-                                    <a href="yazim-kurallari-sayilar-kisaltmalar.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Sayıların ve Kısaltmaların Yazımı</a>
+                                    <a href="yazim-kurallari-buyuk-harf.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Büyük Harflerin Yazımı</a>
+                                    <a href="yazim-kurallari-sayilar-kisaltmalar.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Sayıların ve Kısaltmaların Yazımı</a>
                                     <a href="yazim-kurallari-bitisik-ayri.html" class="block text-[12.5px] font-bold text-rose-600 dark:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 "></i>Bitişik ve Ayrı Yazılan Kelimeler</a>
-                                    <a href="yazim-kurallari-de-ki-mi.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>De, Ki, Mi Yazımı</a>
-                                    <a href="yazim-kurallari-ikilemeler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Düzeltme İşareti, İkilemeler ve Pekiştirmeler</a>
-                                    <a href="yazim-kurallari-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
+                                    <a href="yazim-kurallari-de-ki-mi.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>De, Ki, Mi Yazımı</a>
+                                    <a href="yazim-kurallari-ikilemeler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Düzeltme İşareti, İkilemeler ve Pekiştirmeler</a>
+                                    <a href="yazim-kurallari-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
                                 </div>
                             </div>
                             <!-- 3. Noktalama İşaretleri -->
@@ -117,10 +123,10 @@
                                     <i class="fas fa-chevron-down text-[10px] opacity-70 shrink-0 ml-2 mt-1 transition-transform " id="noktalamaSub-chevron"></i>
                                 </button>
                                 <div id="noktalamaSub" class="pl-7 pr-2 py-1 space-y-1 hidden">
-                                    <a href="noktalama-nokta-virgul.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Nokta ve Virgülün Kullanımı</a>
-                                    <a href="noktalama-noktali-virgul-iki-nokta.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Noktalı Virgül ve İki Nokta</a>
-                                    <a href="noktalama-diger-isaretler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Soru, Ünlem, Kesme, Üç Nokta</a>
-                                    <a href="noktalama-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
+                                    <a href="noktalama-nokta-virgul.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Nokta ve Virgülün Kullanımı</a>
+                                    <a href="noktalama-noktali-virgul-iki-nokta.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Noktalı Virgül ve İki Nokta</a>
+                                    <a href="noktalama-diger-isaretler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Soru, Ünlem, Kesme, Üç Nokta</a>
+                                    <a href="noktalama-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
                                 </div>
                             </div>
                             <!-- 4. Sözcükte Yapı -->
@@ -133,10 +139,10 @@
                                     <i class="fas fa-chevron-down text-[10px] opacity-70 shrink-0 ml-2 mt-1 transition-transform " id="yapiSekilSub-chevron"></i>
                                 </button>
                                 <div id="yapiSekilSub" class="pl-7 pr-2 py-1 space-y-1 hidden">
-                                    <a href="yapi-sekil-kok-ve-yapim.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Kök Türleri ve Yapım Ekleri</a>
-                                    <a href="yapi-sekil-cekim-ekleri.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>İsim ve Fiil Çekim Ekleri</a>
-                                    <a href="yapi-sekil-sozcugun-yapisi.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Sözcüğün Yapısı: Basit, Türemiş, Birleşik</a>
-                                    <a href="yapi-sekil-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
+                                    <a href="yapi-sekil-kok-ve-yapim.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Kök Türleri ve Yapım Ekleri</a>
+                                    <a href="yapi-sekil-cekim-ekleri.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>İsim ve Fiil Çekim Ekleri</a>
+                                    <a href="yapi-sekil-sozcugun-yapisi.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Sözcüğün Yapısı: Basit, Türemiş, Birleşik</a>
+                                    <a href="yapi-sekil-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
                                 </div>
                             </div>
                             <!-- 5. Sözcük Türleri -->
@@ -149,16 +155,16 @@
                                     <i class="fas fa-chevron-down text-[10px] opacity-70 shrink-0 ml-2 mt-1 transition-transform " id="sozcukTurleriSub-chevron"></i>
                                 </button>
                                 <div id="sozcukTurleriSub" class="pl-7 pr-2 py-1 space-y-1 hidden">
-                                    <a href="sozcuk-turleri-isimler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>İsimler (Adlar) ve İsim Tamlamaları</a>
-                                    <a href="sozcuk-turleri-sifatlar.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Sıfatlar (Ön Adlar) ve Sıfat Tamlamaları</a>
-                                    <a href="sozcuk-turleri-zamirler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Zamirler (Adıllar)</a>
-                                    <a href="sozcuk-turleri-zarflar.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Zarflar (Belirteçler)</a>
-                                    <a href="sozcuk-turleri-edat-baglac.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Edat, Bağlaç ve Ünlem</a>
-                                    <a href="sozcuk-turleri-fiiller.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Fiillerde Kip, Çekim ve Anlam Özellikleri</a>
-                                    <a href="sozcuk-turleri-ek-fiil.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Ek-Fiil (Ek-Eylem)</a>
-                                    <a href="sozcuk-turleri-fiilimsiler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Fiilimsiler (Eylemsiler)</a>
-                                    <a href="sozcuk-turleri-fiilde-cati.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Fiilde Çatı</a>
-                                    <a href="sozcuk-turleri-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
+                                    <a href="sozcuk-turleri-isimler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>İsimler (Adlar) ve İsim Tamlamaları</a>
+                                    <a href="sozcuk-turleri-sifatlar.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Sıfatlar (Ön Adlar) ve Sıfat Tamlamaları</a>
+                                    <a href="sozcuk-turleri-zamirler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Zamirler (Adıllar)</a>
+                                    <a href="sozcuk-turleri-zarflar.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Zarflar (Belirteçler)</a>
+                                    <a href="sozcuk-turleri-edat-baglac.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Edat, Bağlaç ve Ünlem</a>
+                                    <a href="sozcuk-turleri-fiiller.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Fiillerde Kip, Çekim ve Anlam Özellikleri</a>
+                                    <a href="sozcuk-turleri-ek-fiil.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Ek-Fiil (Ek-Eylem)</a>
+                                    <a href="sozcuk-turleri-fiilimsiler.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Fiilimsiler (Eylemsiler)</a>
+                                    <a href="sozcuk-turleri-fiilde-cati.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Fiilde Çatı</a>
+                                    <a href="sozcuk-turleri-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
                                 </div>
                             </div>
                             <!-- 6. Cümlenin Ögeleri -->
@@ -171,9 +177,9 @@
                                     <i class="fas fa-chevron-down text-[10px] opacity-70 shrink-0 ml-2 mt-1 transition-transform " id="cumleninOgeleriSub-chevron"></i>
                                 </button>
                                 <div id="cumleninOgeleriSub" class="pl-7 pr-2 py-1 space-y-1 hidden">
-                                    <a href="cumlenin-ogeleri-temel.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Temel Ögeler: Yüklem ve Özne</a>
-                                    <a href="cumlenin-ogeleri-yardimci.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Yardımcı Ögeler: Nesne, Dolaylı Tümleç ve Zarf Tümleci</a>
-                                    <a href="cumlenin-ogeleri-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
+                                    <a href="cumlenin-ogeleri-temel.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Temel Ögeler: Yüklem ve Özne</a>
+                                    <a href="cumlenin-ogeleri-yardimci.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Yardımcı Ögeler: Nesne, Dolaylı Tümleç ve Zarf Tümleci</a>
+                                    <a href="cumlenin-ogeleri-analiz.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>⭐ Çıkmış Analizleri</a>
                                 </div>
                             </div>
                             <!-- 7. Cümle Türleri -->
@@ -186,7 +192,7 @@
                                     <i class="fas fa-chevron-down text-[10px] opacity-70 shrink-0 ml-2 mt-1 transition-transform " id="cumleTurleriSub-chevron"></i>
                                 </button>
                                 <div id="cumleTurleriSub" class="pl-7 pr-2 py-1 space-y-1 hidden">
-                                    <a href="cumle-turleri-yapi.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-200 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Yapısına Göre Cümleler</a>
+                                    <a href="cumle-turleri-yapi.html" class="block text-[12.5px] font-medium text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 py-1.5 transition-colors"><i class="fas fa-caret-right mr-1.5 opacity-50"></i>Yapısına Göre Cümleler</a>
                                 </div>
                             </div>
                             <div class="space-y-1 mt-2">
